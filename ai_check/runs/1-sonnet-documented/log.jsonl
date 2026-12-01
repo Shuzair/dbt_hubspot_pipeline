@@ -1,0 +1,45 @@
+{"at": "2026-11-30 17:06:13", "kind": "sql", "sql": "select * from dim_owners", "rows": 6}
+{"at": "2026-11-30 17:06:14", "kind": "sql", "sql": "select * from dim_pipeline_stages", "rows": 7}
+{"at": "2026-11-30 17:06:14", "kind": "sql", "sql": "select * from sales_metrics_monthly order by month_start", "rows": 12}
+{"at": "2026-11-30 17:06:20", "kind": "sql", "sql": "select sum(deals_won_through_pipeline) w, sum(deals_lost_through_pipeline) l, sum(deals_won_through_pipeline)*100.0/(sum(deals_won_through_pipeline)+sum(deals_lost_through_pipeline)) wr, sum(days_to_close_won_total)*1.0/sum(deals_won_through_pipeline) d, sum(expansion_amount_won) e from sales_metrics_monthly", "rows": 1}
+{"at": "2026-11-30 17:06:21", "kind": "sql", "sql": "select sum(amount_won) from sales_metrics_monthly where month_start between '2026-07-01' and '2026-09-01'", "rows": 1}
+{"at": "2026-11-30 17:06:21", "kind": "sql", "sql": "select median(days_to_close) from fct_deals where is_won and closed_through_pipeline and deal_type='existingbusiness'", "rows": 1}
+{"at": "2026-11-30 17:06:22", "kind": "sql", "sql": "select deal_type,count(*) from fct_deals group by 1", "rows": 2}
+{"at": "2026-11-30 17:06:22", "kind": "sql", "sql": "select deal_source, sum(case when is_won then 1 else 0 end) w, sum(case when is_lost then 1 else 0 end) l, round(100.0*sum(case when is_won then 1 else 0 end)/count(*),2) wr from fct_deals where closed_through_pipeline group by 1 order by wr desc", "rows": 4}
+{"at": "2026-11-30 17:06:27", "kind": "sql", "sql": "select sum(amount) from fct_deals where is_won and deal_type='existingbusiness'", "rows": 1}
+{"at": "2026-11-30 17:06:28", "kind": "sql", "sql": "select count(*) from fct_deals where is_won and close_date>='2026-03-01' and close_date<'2026-04-01'", "rows": 1}
+{"at": "2026-11-30 17:06:28", "kind": "sql", "sql": "select stage_label, count(*) from fct_deals where is_lost and closed_through_pipeline group by 1", "rows": 1}
+{"at": "2026-11-30 17:06:28", "kind": "sql", "sql": "select f.stage_id, count(*) from fct_deals d join (select deal_id, max(s.stage_order) m from fct_deal_stage_history h join dim_pipeline_stages s using(stage_id) where not s.is_closed group by 1) x using(deal_id) join dim_pipeline_stages f on f.stage_order=x.m where d.is_lost and d.closed_through_pipeline group by 1", "rows": 5}
+{"at": "2026-11-30 17:06:29", "kind": "sql", "sql": "select * from sales_funnel order by deal_source, stage_id", "rows": 20}
+{"at": "2026-11-30 17:06:36", "kind": "answer", "id": "S01", "value": "19", "note": "deals_won March 2026 by close_date, all won incl. typed-in"}
+{"at": "2026-11-30 17:06:36", "kind": "answer", "id": "S02", "value": "34.6", "note": "win_rate March, pipeline deals only (18/(18+34))"}
+{"at": "2026-11-30 17:06:36", "kind": "answer", "id": "S03", "value": "35.7", "note": "188/(188+338) through-pipeline deals, summed monthly"}
+{"at": "2026-11-30 17:06:37", "kind": "answer", "id": "S04", "value": "325510", "note": "sum amount_won Jul-Sep 2026 by close_date"}
+{"at": "2026-11-30 17:06:37", "kind": "answer", "id": "S05", "value": "141680", "note": "won deals with deal_type existingbusiness, all period"}
+{"at": "2026-11-30 17:06:37", "kind": "answer", "id": "S06", "value": "36.9", "note": "total days/ won through pipeline (6917/188)"}
+{"at": "2026-11-30 17:06:37", "kind": "answer", "id": "S07", "value": "23.5", "note": "median days_to_close, won, closed_through_pipeline, existingbusiness"}
+{"at": "2026-11-30 17:06:38", "kind": "answer", "id": "S08", "value": "product_usage", "note": "win rate won/(won+lost) through pipeline 55.0%"}
+{"at": "2026-11-30 17:06:38", "kind": "answer", "id": "S09", "value": "Appointment scheduled", "note": "lost through-pipeline deals by furthest open stage reached (119); current stage is always Closed lost so used furthest stage per sales_funnel deals_lost_here definition"}
+{"at": "2026-11-30 17:06:38", "kind": "answer", "id": "S10", "value": "84.7", "note": "won 188 / deals_reached at Contract sent 222 (sum over sources)"}
+{"at": "2026-11-30 17:06:39", "kind": "sql", "sql": "select * from fct_deals limit 2", "rows": 2}
+{"at": "2026-11-30 17:06:45", "kind": "sql", "sql": "select sum(amount) from fct_deals where is_open and is_overdue", "rows": 1}
+{"at": "2026-11-30 17:06:46", "kind": "sql", "sql": "select sum(amount), count(*) from fct_deals where is_open", "rows": 1}
+{"at": "2026-11-30 17:06:46", "kind": "sql", "sql": "select o.owner_name, sum(p.amount) s from fct_pipeline_daily p join dim_owners o using(owner_id) where date_day='2026-05-31' group by 1 order by s desc", "rows": 5}
+{"at": "2026-11-30 17:06:46", "kind": "sql", "sql": "select avg(amount), count(amount), count(*) from fct_deals where is_won and deal_type='newbusiness'", "rows": 1}
+{"at": "2026-11-30 17:06:47", "kind": "sql", "sql": "select sum(amount), sum(weighted_amount) from fct_pipeline_daily where date_day='2026-06-30'", "rows": 1}
+{"at": "2026-11-30 17:06:47", "kind": "sql", "sql": "select max(date_day), max(closed_at) from fct_pipeline_daily, fct_deals", "rows": 1}
+{"at": "2026-11-30 17:06:47", "kind": "sql", "sql": "select sum(amount) from fct_deals where is_open and expected_close_date<=(select max(date_day) from fct_pipeline_daily)", "rows": 1}
+{"at": "2026-11-30 17:06:53", "kind": "sql", "sql": "select median(days_in_stage), count(*) from fct_deal_stage_history where stage_id='qualifiedtobuy' and exited_at is not null", "rows": 1}
+{"at": "2026-11-30 17:06:54", "kind": "sql", "sql": "select count(*) from fct_deals where is_close_date_set_back", "rows": 1}
+{"at": "2026-11-30 17:06:54", "kind": "sql", "sql": "select count(*), sum(case when is_won then 1 else 0 end), 100.0*sum(case when is_won then 1 else 0 end)/count(*) from fct_deals where created_date>='2026-01-01' and created_date<'2027-07-01' and created_date<'2026-07-01'", "rows": 1}
+{"at": "2026-11-30 17:06:55", "kind": "sql", "sql": "select sum(monthly_amount) from fct_deals where is_won and close_date>='2026-10-01' and close_date<'2026-11-01'", "rows": 1}
+{"at": "2026-11-30 17:07:01", "kind": "answer", "id": "S11", "value": "470130", "note": "open_amount_at_month_end June 2026, matches fct_pipeline_daily 2026-06-30"}
+{"at": "2026-11-30 17:07:01", "kind": "answer", "id": "S12", "value": "217977", "note": "weighted_amount_at_month_end June 2026"}
+{"at": "2026-11-30 17:07:01", "kind": "answer", "id": "S13", "value": "224870", "note": "open deals with is_overdue (expected close <= 2026-10-31, last data day)"}
+{"at": "2026-11-30 17:07:02", "kind": "answer", "id": "S14", "value": "Demo Rep 4", "note": "fct_pipeline_daily 2026-05-31 sum amount by owner_id: 106520"}
+{"at": "2026-11-30 17:07:02", "kind": "answer", "id": "S15", "value": "8949.61", "note": "avg amount of all won newbusiness deals (152), incl. typed-in"}
+{"at": "2026-11-30 17:07:02", "kind": "answer", "id": "S16", "value": "7.28", "note": "median days_in_stage of completed stays (exited) in Qualified to buy, 423 stays, all deals"}
+{"at": "2026-11-30 17:07:03", "kind": "answer", "id": "S17", "value": "21", "note": "count is_close_date_set_back"}
+{"at": "2026-11-30 17:07:03", "kind": "answer", "id": "S18", "value": "39.6", "note": "113 won / 285 created Jan-Jun 2026 (open and lost in denominator)"}
+{"at": "2026-11-30 17:07:04", "kind": "answer", "id": "S19", "value": "15225.01", "note": "sum monthly_amount of deals won with close_date in Oct 2026"}
+{"at": "2026-11-30 17:07:04", "kind": "answer", "id": "S20", "value": "CANNOT", "note": "No history of close date changes; only the current expected_close_date and amount_changes exist, so push-back count for open deals is not derivable"}

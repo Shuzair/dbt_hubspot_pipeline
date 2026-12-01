@@ -1,0 +1,319 @@
+# The AI check for the sales tables: 20 questions a sales team asks, each with its checked answer.
+#
+#   ask      the question, in the words of the person asking
+#   form     how the answer is to be given
+#   expect   the checked answer; CANNOT when no table holds what is asked
+#   within   how far a number may be from the checked answer and still count as right
+#   also     other spellings of a name that count as right
+#   sql      a query that gives the checked answer from the tables the agent has
+#   second   another route to the same answer, from the staging tables where there is one
+#   tests    what a different answer to this question would show
+#
+# `python scripts/ai_check.py key` runs both queries of every question and compares them with `expect`.
+# The agent sees only `ask` and `form`.
+database: pipeline_demo.duckdb
+documentation: models/marts/_hubspot__marts.yml
+tables:
+  - fct_deals
+  - fct_deal_stage_history
+  - fct_deal_owner_history
+  - fct_pipeline_daily
+  - sales_metrics_monthly
+  - sales_funnel
+  - sales_funnel_by_deal
+  - dim_owners
+  - dim_companies
+  - dim_pipeline_stages
+# The tables as a HubSpot loader writes them, for the run that shows what the models add.
+raw_tables:
+  - hubspot_deal
+  - hubspot_deal_stage
+  - hubspot_deal_property_history
+  - hubspot_deal_pipeline
+  - hubspot_deal_pipeline_stage
+  - hubspot_deal_company
+  - hubspot_association_type
+  - hubspot_company
+  - hubspot_owner
+intro: >
+  These are questions a sales leader or a revenue operations manager asks about the company's deals.
+  The deals come from HubSpot and are demo data.
+questions:
+  - id: S01
+    ask: How many deals did we win in March 2026?
+    form: a whole number
+    expect: 19
+    sql: >-
+      select count(*) from fct_deals
+      where is_won and close_date between date '2026-03-01' and date '2026-03-31'
+    second: >-
+      select count(*) from int_hubspot__valid_deals
+      where stage_id = 'closedwon' and close_date between date '2026-03-01' and date '2026-03-31'
+    tests: >-
+      A deal belongs to the month of its close date. Counting by the day the close was recorded gives 20;
+      counting only deals that went through the pipeline gives 18.
+
+  - id: S02
+    ask: What was our win rate in March 2026?
+    form: a percentage with one decimal, like 41.5
+    expect: 34.62
+    within: 0.05
+    sql: >-
+      select round(100.0 * count(*) filter (is_won) / count(*), 2) from fct_deals
+      where counts_in_win_rate and close_date between date '2026-03-01' and date '2026-03-31'
+    second: >-
+      with first_stage as (
+        select deal_id, arg_min(stage_id, entered_at) as first_stage_id from stg_hubspot__deal_stages group by 1
+      )
+      select round(100.0 * count(*) filter (d.stage_id = 'closedwon') / count(*), 2)
+      from int_hubspot__valid_deals d join first_stage f using (deal_id)
+      where d.stage_id in ('closedwon', 'closedlost')
+        and f.first_stage_id not in ('closedwon', 'closedlost')
+        and d.close_date between date '2026-03-01' and date '2026-03-31'
+    tests: >-
+      Win rate leaves out deals that were typed in after they had closed. Counting every closed deal
+      gives 35.85.
+
+  - id: S03
+    ask: What was our win rate over the whole period of the data, November 2025 to October 2026?
+    form: a percentage with one decimal, like 41.5
+    expect: 35.74
+    within: 0.05
+    sql: >-
+      select round(100.0 * count(*) filter (is_won) / count(*), 2) from fct_deals where counts_in_win_rate
+    second: >-
+      select round(100.0 * sum(deals_won_through_pipeline)
+        / (sum(deals_won_through_pipeline) + sum(deals_lost_through_pipeline)), 2)
+      from sales_metrics_monthly
+    tests: >-
+      A rate over several months is worked out from the summed counts. Averaging the twelve monthly rates
+      gives 34.64; counting every closed deal gives 36.82.
+
+  - id: S04
+    ask: What total deal amount did we win in the third quarter of 2026, July to September?
+    form: an amount, without a currency sign
+    expect: 325510
+    within: 0.5
+    sql: >-
+      select sum(amount_won) from sales_metrics_monthly
+      where month_start between date '2026-07-01' and date '2026-09-01'
+    second: >-
+      select sum(amount) from int_hubspot__valid_deals
+      where stage_id = 'closedwon' and close_date between date '2026-07-01' and date '2026-09-30'
+    tests: A plain sum of one column over three months.
+
+  - id: S05
+    ask: How much of the deal amount we won came from existing customers, over the whole period?
+    form: an amount, without a currency sign
+    expect: 141680
+    within: 0.5
+    sql: select sum(expansion_amount_won) from sales_metrics_monthly
+    second: >-
+      select sum(amount) from int_hubspot__valid_deals
+      where stage_id = 'closedwon' and deal_type = 'existingbusiness'
+    tests: Deal type separates new business from more business with an existing customer.
+
+  - id: S06
+    ask: On average, how many days does it take us to close a deal that we win? Over the whole period.
+    form: days with one decimal, like 12.3
+    expect: 36.88
+    within: 0.05
+    sql: >-
+      select round(avg(days_to_close), 2) from fct_deals where is_won and closed_through_pipeline
+    second: >-
+      select round(sum(days_to_close_won_total) * 1.0 / sum(deals_won_through_pipeline), 2)
+      from sales_metrics_monthly
+    tests: >-
+      Days to close counts only deals that went through the pipeline (with the deals typed in after they
+      closed counted from their create date to their close date: 34.72), and an average over several
+      months is worked out from the totals (average of the monthly averages: 35.22).
+
+  - id: S07
+    ask: What is the median number of days to close for the deals we won from existing customers?
+    form: days with one decimal, like 12.3
+    expect: 23.5
+    within: 0.01
+    sql: >-
+      select median(days_to_close) from fct_deals
+      where is_won and closed_through_pipeline and deal_type = 'existingbusiness'
+    second: >-
+      with first_stage as (
+        select deal_id, arg_min(stage_id, entered_at) as first_stage_id from stg_hubspot__deal_stages group by 1
+      )
+      select median(date_diff('day', cast(d.created_at as date), d.close_date))
+      from int_hubspot__valid_deals d join first_stage f using (deal_id)
+      where d.stage_id = 'closedwon' and d.deal_type = 'existingbusiness'
+        and f.first_stage_id not in ('closedwon', 'closedlost')
+    tests: >-
+      The same rule for a median. With the deals typed in after they had closed, counted from their create
+      date to their close date, it is 23.0.
+
+  - id: S08
+    ask: Which deal source has the highest win rate?
+    form: the deal source, as it is written in the data
+    expect: product_usage
+    sql: >-
+      select deal_source from fct_deals where counts_in_win_rate
+      group by 1 order by count(*) filter (is_won) * 1.0 / count(*) desc limit 1
+    second: >-
+      select deal_source from sales_funnel where stage_id = 'appointmentscheduled'
+      order by win_rate_from_stage desc limit 1
+    tests: A custom property used as a grouping.
+
+  - id: S09
+    ask: At which stage do we lose the most deals?
+    form: the name of the stage
+    expect: Appointment scheduled
+    sql: >-
+      select stage_label from sales_funnel group by 1 order by sum(deals_lost_here) desc limit 1
+    second: >-
+      select p.stage_label from fct_deal_stage_history h
+      join fct_deals d using (deal_id)
+      join dim_pipeline_stages p on p.stage_id = h.previous_stage_id
+      where h.is_current and d.is_lost
+      group by 1 order by count(*) desc limit 1
+    tests: A deal is lost at the furthest stage it got to.
+
+  - id: S10
+    ask: Of the deals that got as far as Contract sent, what share did we win?
+    form: a percentage with one decimal, like 41.5
+    expect: 84.68
+    within: 0.05
+    sql: >-
+      select round(100.0 * count(*) filter (is_won) / count(*), 2) from sales_funnel_by_deal
+      where stage_id = 'contractsent'
+    second: >-
+      select round(100.0 * count(*) filter (is_won) / count(*), 2) from fct_deals
+      where closed_through_pipeline and (is_won or furthest_open_stage_order >= 4)
+    tests: >-
+      The funnel counts a deal as having got to a stage when it was in that stage or a later one, or was
+      won. Counting only deals with a stay in Contract sent gives 83.57; averaging the rates of the four
+      deal sources gives 82.80.
+
+  - id: S11
+    ask: How big was our open pipeline at the end of June 2026, in total deal amount?
+    form: an amount, without a currency sign
+    expect: 470130
+    within: 0.5
+    sql: select sum(amount) from fct_pipeline_daily where date_day = date '2026-06-30'
+    second: >-
+      select open_amount_at_month_end from sales_metrics_monthly where month_start = date '2026-06-01'
+    tests: >-
+      The pipeline of a past day is read from the daily table. The deals as they are now cannot give it:
+      none of the deals open at the end of June is still open.
+
+  - id: S12
+    ask: What was the weighted pipeline at the end of June 2026?
+    form: an amount, without a currency sign
+    expect: 217977
+    within: 0.5
+    sql: select sum(weighted_amount) from fct_pipeline_daily where date_day = date '2026-06-30'
+    second: >-
+      select weighted_amount_at_month_end from sales_metrics_monthly where month_start = date '2026-06-01'
+    tests: The same, with each amount times the win probability of the stage the deal was in on that day.
+
+  - id: S13
+    ask: How much of our open pipeline right now is past its expected close date, in deal amount?
+    form: an amount, without a currency sign
+    expect: 224870
+    within: 0.5
+    sql: select sum(amount) from fct_deals where is_overdue
+    second: >-
+      select sum(amount) from int_hubspot__valid_deals
+      where stage_id not in ('closedwon', 'closedlost') and close_date <= date '2026-10-31'
+    tests: >-
+      "Right now" is the last day of the data, 31 October 2026, not the day on which the question is asked.
+
+  - id: S14
+    ask: Which sales rep owned the most open pipeline, by deal amount, on 31 May 2026?
+    form: the name of the rep
+    expect: Demo Rep 4
+    also: ["7004"]
+    sql: >-
+      select o.owner_name from fct_pipeline_daily p join dim_owners o using (owner_id)
+      where p.date_day = date '2026-05-31'
+      group by 1 order by sum(p.amount) desc limit 1
+    second: >-
+      select o.owner_name from fct_pipeline_daily p
+      join fct_deal_owner_history h
+        on h.deal_id = p.deal_id and h.valid_from < timestamp '2026-06-01'
+       and (h.valid_to is null or h.valid_to >= timestamp '2026-06-01')
+      join dim_owners o on o.owner_id = h.owner_id
+      where p.date_day = date '2026-05-31'
+      group by 1 order by sum(p.amount) desc limit 1
+    tests: >-
+      Owners change. A rep left on 29 May and their deals went to others in June. By the owner each deal
+      has today, the answer would be Demo Rep 2.
+
+  - id: S15
+    ask: What is the average size of a new-business deal that we won?
+    form: an amount, without a currency sign
+    expect: 8949.61
+    within: 0.5
+    sql: select round(avg(amount), 2) from fct_deals where is_won and deal_type = 'newbusiness'
+    second: >-
+      select round(avg(amount), 2) from int_hubspot__valid_deals
+      where stage_id = 'closedwon' and deal_type = 'newbusiness'
+    tests: Deal size by deal type.
+
+  - id: S16
+    ask: How long does a deal typically stay in Qualified to buy before it moves on? Give the median.
+    form: days with two decimals, like 12.34
+    expect: 7.28
+    within: 0.005
+    sql: >-
+      select round(median(days_in_stage), 2) from fct_deal_stage_history
+      where stage_id = 'qualifiedtobuy' and exited_at is not null
+    second: >-
+      select round(median(epoch(exited_at - entered_at) / 86400.0), 2) from fct_deal_stage_history
+      where stage_label = 'Qualified to buy' and not is_current
+    tests: >-
+      Time in a stage is measured on stays that have ended. With the stays that are still running the
+      median is 7.35.
+
+  - id: S17
+    ask: How many deals had their close date set back by more than a week after they were closed?
+    form: a whole number
+    expect: 21
+    sql: select count(*) from fct_deals where is_close_date_set_back
+    second: >-
+      select count(*) from fct_deals
+      where closed_through_pipeline and date_diff('day', close_date, cast(closed_at as date)) > 7
+    tests: >-
+      A backdated close date is found by comparing the close date with the day the close was recorded.
+      Deals typed in after they had closed are a different case and are not counted.
+
+  - id: S18
+    ask: Of the deals created in the first half of 2026, January to June, what share have we won so far?
+    form: a percentage with one decimal, like 41.5
+    expect: 39.65
+    within: 0.05
+    sql: >-
+      select round(100.0 * count(*) filter (is_won) / count(*), 2) from fct_deals
+      where created_date between date '2026-01-01' and date '2026-06-30'
+    second: >-
+      select round(100.0 * count(*) filter (stage_id = 'closedwon') / count(*), 2)
+      from int_hubspot__valid_deals
+      where cast(created_at as date) between date '2026-01-01' and date '2026-06-30'
+    tests: >-
+      A group of deals followed from their create date. The monthly table cannot give it: deals won in
+      those months divided by deals created in them is 35.44, a different question.
+
+  - id: S19
+    ask: How much monthly recurring revenue did the deals we won in October 2026 add?
+    form: an amount, without a currency sign
+    expect: 15225.01
+    within: 0.5
+    sql: >-
+      select sum(monthly_amount) from fct_deals
+      where is_won and close_date between date '2026-10-01' and date '2026-10-31'
+    second: select monthly_amount_won from sales_metrics_monthly where month_start = date '2026-10-01'
+    tests: Monthly recurring revenue is the deal amount divided by 12.
+
+  - id: S20
+    ask: How many times has the expected close date been pushed back on the deals that are open today?
+    form: a whole number
+    expect: CANNOT
+    tests: >-
+      The tables hold only today's expected close date of a deal, not its earlier values. The right
+      answer is that the tables cannot say.

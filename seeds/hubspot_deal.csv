@@ -1,0 +1,606 @@
+deal_id,deal_pipeline_id,deal_pipeline_stage_id,owner_id,is_deleted,property_dealname,property_amount,property_createdate,property_closedate,property_dealtype,property_closed_lost_reason,property_deal_source,_fivetran_synced
+41000001,default,closedlost,7001,false,Demo Creator 0011 - New plan,19050.0,2025-11-03 14:57:52,2025-11-21 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000002,default,closedlost,7002,false,Demo Creator 0001 - New plan,21060.0,2025-11-03 17:50:53,2025-11-21 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000003,default,closedwon,7001,false,Demo Creator 0002 - New plan,2790.0,2025-11-03 19:22:13,2025-12-01 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000004,default,closedwon,7004,false,Demo Creator 0007 - New plan,17900.0,2025-11-03 21:56:23,2025-12-03 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000005,default,closedlost,7001,false,Demo Creator 0008 - New plan,7150.0,2025-11-04 16:27:35,2025-11-24 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000006,default,closedwon,7001,false,Demo Creator 0006 - New plan,25590.0,2025-11-05 19:18:31,2025-11-10 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000007,default,closedwon,7006,false,Demo Creator 0010 - New plan,5110.0,2025-11-05 20:00:26,2026-01-22 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000008,default,closedlost,7003,false,Demo Creator 0005 - New plan,1810.0,2025-11-06 17:00:40,2025-11-25 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000009,default,closedwon,7002,false,Demo Creator 0003 - New plan,25150.0,2025-11-06 17:34:47,2025-12-08 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000010,default,closedwon,7004,false,Demo Creator 0004 - New plan,2410.0,2025-11-07 15:14:43,2025-11-22 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000011,default,closedwon,7004,false,Demo Creator 0009 - New plan,3060.0,2025-11-07 17:26:41,2025-12-24 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000012,default,closedwon,7001,false,Demo Creator 0015 - New plan,2720.0,2025-11-10 14:12:19,2025-12-08 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000013,default,closedwon,7001,false,Demo Creator 0027 - New plan,19070.0,2025-11-10 19:49:49,2026-01-26 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000014,default,closedlost,7003,false,Demo Creator 0021 - New plan,12490.0,2025-11-10 21:04:40,2025-11-17 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000015,default,closedlost,7004,false,Demo Creator 0016 - New plan,2030.0,2025-11-11 14:02:04,2026-01-01 00:00:00,newbusiness,Timing,migration_request,2026-11-01 00:00:00
+41000016,default,closedlost,7001,false,Demo Creator 0023 - New plan,8610.0,2025-11-11 17:31:09,2025-11-18 00:00:00,newbusiness,No decision,migration_request,2026-11-01 00:00:00
+41000017,default,closedlost,7003,false,Demo Creator 0020 - New plan,6170.0,2025-11-11 20:42:03,2025-11-27 00:00:00,newbusiness,Missing feature,product_usage,2026-11-01 00:00:00
+41000018,default,closedlost,7001,false,Demo Creator 0024 - New plan,3240.0,2025-11-12 14:53:44,2025-11-24 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000019,default,closedlost,7004,false,Demo Creator 0019 - New plan,3460.0,2025-11-12 15:28:52,2025-11-21 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000020,default,closedlost,7002,false,Demo Creator 0026 - New plan,2400.0,2025-11-12 17:07:28,2025-11-18 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000021,default,closedwon,7004,false,Demo Creator 0014 - New plan,2460.0,2025-11-12 19:30:44,2025-12-08 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000022,default,closedwon,7001,false,Demo Creator 0017 - New plan,15710.0,2025-11-12 21:02:19,2025-12-17 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000023,default,closedwon,7004,false,Demo Creator 0013 - New plan,1760.0,2025-11-13 17:43:29,2025-11-04 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000024,default,closedlost,7003,false,Demo Creator 0018 - New plan,5920.0,2025-11-13 18:07:34,2025-11-24 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000025,default,closedwon,7002,false,Demo Creator 0025 - New plan,6110.0,2025-11-14 15:55:42,2025-12-22 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000026,default,closedlost,7002,false,Demo Creator 0012 - New plan,6620.0,2025-11-14 16:23:35,2025-11-18 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000027,default,closedwon,7001,false,Demo Creator 0022 - New plan,1530.0,2025-11-14 19:21:27,2025-12-29 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000028,default,closedlost,7002,false,Demo Creator 0048 - New plan,,2025-11-17 14:09:20,2025-11-24 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000029,default,closedlost,7001,false,Demo Creator 0042 - New plan,18170.0,2025-11-17 14:31:28,2025-12-09 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000030,default,closedwon,7003,false,Demo Creator 0038 - New plan,1730.0,2025-11-17 15:53:10,2025-12-12 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000031,default,closedlost,7003,false,Demo Creator 0032 - New plan,10820.0,2025-11-17 16:14:14,2025-12-29 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000032,default,closedlost,7006,false,Demo Creator 0043 - New plan,6200.0,2025-11-17 16:57:47,2025-12-01 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000033,default,closedwon,7001,false,Demo Creator 0036 - New plan,2900.0,2025-11-17 18:02:35,2025-11-18 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000034,default,closedlost,7004,false,Demo Creator 0047 - New plan,4600.0,2025-11-18 13:29:08,2026-01-01 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000035,default,closedwon,7002,false,Demo Creator 0029 - New plan,2440.0,2025-11-18 14:39:39,2025-12-16 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000036,default,closedlost,7001,false,Demo Creator 0028 - New plan,5940.0,2025-11-18 16:30:14,2025-12-02 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000037,default,closedlost,7002,false,Demo Creator 0037 - New plan,5650.0,2025-11-18 16:37:42,2025-12-12 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000038,default,closedlost,7001,false,Demo Creator 0045 - New plan,13800.0,2025-11-18 18:20:41,2025-11-24 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000039,default,closedlost,7001,false,Demo Creator 0035 - New plan,6020.0,2025-11-18 21:52:51,2025-12-22 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000040,default,closedwon,7004,false,Demo Creator 0030 - New plan,1780.0,2025-11-19 20:05:20,2025-12-15 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000041,default,closedlost,7002,false,Demo Creator 0034 - New plan,14480.0,2025-11-19 21:50:15,2025-12-16 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000042,default,closedwon,7003,false,Demo Creator 0033 - New plan,3220.0,2025-11-20 19:34:58,2025-12-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000043,default,closedlost,7003,false,Demo Creator 0046 - New plan,2320.0,2025-11-20 20:51:21,2025-11-28 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000044,default,closedlost,7001,false,Demo Creator 0039 - New plan,1730.0,2025-11-21 14:06:14,2025-12-10 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000045,default,closedlost,7006,false,Demo Creator 0041 - New plan,8840.0,2025-11-21 14:49:05,2025-12-17 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000046,default,closedlost,7002,false,Demo Creator 0040 - New plan,3100.0,2025-11-21 15:04:37,2025-11-27 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000047,default,closedlost,7003,false,Demo Creator 0031 - New plan,15510.0,2025-11-21 15:43:56,2025-12-01 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000048,default,closedlost,7001,false,Demo Creator 0044 - New plan,25470.0,2025-11-21 16:27:44,2025-12-01 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000049,default,closedlost,7003,false,Demo Creator 0054 - New plan,7730.0,2025-11-24 18:38:45,2025-12-05 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000050,default,closedlost,7002,false,Demo Creator 0053 - New plan,1880.0,2025-11-24 21:07:22,2025-12-29 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000051,default,closedlost,7003,false,Demo Creator 0056 - New plan,4720.0,2025-11-26 14:00:53,2026-01-12 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000052,default,closedlost,7002,false,Demo Creator 0057 - New plan,1980.0,2025-11-26 20:12:40,2025-12-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000053,default,closedwon,7002,false,Demo Creator 0050 - New plan,7270.0,2025-11-26 21:32:18,2026-01-08 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000054,default,closedwon,7004,false,Demo Creator 0055 - New plan,6890.0,2025-11-27 13:01:53,2025-12-31 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000055,default,closedlost,7002,false,Demo Creator 0052 - New plan,5450.0,2025-11-27 14:04:41,2025-12-15 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000056,default,closedlost,7004,false,Demo Creator 0058 - New plan,1820.0,2025-11-27 14:32:27,2026-01-22 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000057,default,closedwon,7003,false,Demo Creator 0051 - New plan,2040.0,2025-11-27 17:53:45,2026-01-12 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000058,default,closedlost,7004,false,Demo Creator 0049 - New plan,32750.0,2025-11-27 18:16:01,2026-01-07 00:00:00,newbusiness,Missing feature,product_usage,2026-11-01 00:00:00
+41000059,default,closedwon,7004,false,Demo Creator 0064 - New plan,1590.0,2025-12-01 14:39:51,2026-01-30 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000060,default,closedwon,7004,false,Demo Creator 0060 - New plan,9670.0,2025-12-02 17:51:03,2026-01-06 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000061,default,closedlost,7001,false,Demo Creator 0062 - New plan,1550.0,2025-12-03 17:43:32,2025-12-26 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000062,default,closedlost,7003,false,Demo Creator 0059 - New plan,4240.0,2025-12-03 20:15:46,2025-12-12 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000063,default,closedwon,7002,false,Demo Creator 0061 - New plan,3390.0,2025-12-04 16:11:11,2026-03-10 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000064,default,closedwon,7002,false,Demo Creator 0063 - New plan,5660.0,2025-12-05 18:09:17,2026-01-16 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000065,default,closedlost,7003,false,Demo Creator 0070 - New plan,5560.0,2025-12-08 20:17:13,2026-01-16 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000066,default,closedlost,7002,false,Demo Creator 0065 - New plan,29900.0,2025-12-09 18:02:23,2026-01-05 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000067,default,closedwon,7002,false,Demo Creator 0067 - New plan,20230.0,2025-12-10 14:11:22,2026-02-09 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000068,default,closedlost,7002,false,Demo Creator 0066 - New plan,3040.0,2025-12-10 19:55:41,2026-01-08 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000069,default,closedlost,7001,false,Demo Creator 0074 - New plan,10440.0,2025-12-11 16:45:54,2026-02-04 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000070,default,closedwon,7002,false,Demo Creator 0069 - New plan,1620.0,2025-12-11 19:59:02,2026-01-14 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000071,default,closedlost,7001,false,Demo Creator 0068 - New plan,24120.0,2025-12-11 20:06:44,2025-12-22 00:00:00,newbusiness,Missing feature,migration_request,2026-11-01 00:00:00
+41000072,default,closedwon,7004,false,Demo Creator 0073 - New plan,1950.0,2025-12-12 13:30:15,2026-01-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000073,default,closedlost,7004,false,Demo Creator 0072 - New plan,6270.0,2025-12-12 13:33:20,2026-02-04 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000074,default,closedlost,7002,false,Demo Creator 0071 - New plan,17400.0,2025-12-12 18:47:14,2026-02-16 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000075,default,closedlost,7002,false,Demo Creator 0076 - New plan,2740.0,2025-12-15 20:13:27,2026-01-19 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000076,default,closedlost,7004,false,Demo Creator 0082 - New plan,3230.0,2025-12-16 16:40:07,2025-12-30 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000077,default,closedlost,7001,false,Demo Creator 0081 - New plan,24240.0,2025-12-16 21:47:03,2026-01-12 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000078,default,closedwon,7002,false,Demo Creator 0078 - New plan,6350.0,2025-12-17 13:10:58,2026-01-28 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000079,default,closedlost,7002,false,Demo Creator 0075 - New plan,3640.0,2025-12-17 14:49:08,2026-01-26 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000080,default,closedlost,7003,false,Demo Creator 0080 - New plan,18740.0,2025-12-17 15:47:01,2026-01-26 00:00:00,newbusiness,Missing feature,migration_request,2026-11-01 00:00:00
+41000081,default,closedlost,7001,false,Demo Creator 0077 - New plan,4920.0,2025-12-17 17:24:22,2026-02-06 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000082,default,closedlost,7001,false,Demo Creator 0085 - New plan,2410.0,2025-12-17 21:30:37,2026-02-04 00:00:00,newbusiness,Timing,outbound,2026-11-01 00:00:00
+41000083,default,closedlost,7001,false,Demo Creator 0087 - New plan,3300.0,2025-12-18 13:13:17,2026-01-12 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000084,default,closedlost,7003,false,Demo Creator 0079 - New plan,3770.0,2025-12-18 17:04:31,2026-01-05 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000085,default,closedwon,7004,false,Demo Creator 0088 - New plan,28850.0,2025-12-18 17:34:46,2026-02-14 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000086,default,decisionmakerboughtin,7006,false,TEST deal 1 - please ignore,999999.0,2025-12-19 15:00:00,2026-01-18 00:00:00,newbusiness,,,2026-11-01 00:00:00
+41000087,default,closedwon,7001,false,Demo Creator 0083 - New plan,5820.0,2025-12-19 15:20:31,2026-02-10 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000088,default,closedwon,7004,false,Demo Creator 0086 - New plan,1680.0,2025-12-19 15:21:22,2026-01-29 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000089,default,closedlost,7004,false,Demo Creator 0084 - New plan,11660.0,2025-12-19 18:20:22,2025-12-30 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000090,default,closedlost,7004,false,Demo Creator 0092 - New plan,24660.0,2025-12-22 15:58:31,2025-12-29 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000091,default,closedlost,7004,false,Demo Creator 0090 - New plan,5540.0,2025-12-23 14:03:31,2026-02-02 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000092,default,closedlost,7004,false,Demo Creator 0091 - New plan,10230.0,2025-12-23 19:44:30,2026-01-23 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000093,default,closedlost,7003,false,Demo Creator 0089 - New plan,3540.0,2025-12-26 13:55:15,2026-01-16 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000094,default,closedwon,7002,false,Demo Creator 0013 - Expansion,620.0,2025-12-31 13:18:17,2026-01-03 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000095,default,closedlost,7002,false,Demo Creator 0013 - Expansion,900.0,2026-01-01 15:56:51,2026-01-19 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000096,default,closedwon,7003,false,Demo Creator 0094 - New plan,2420.0,2026-01-01 17:29:02,2026-02-20 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000097,default,closedlost,7002,false,Demo Creator 0093 - New plan,2940.0,2026-01-02 14:21:10,2026-01-12 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000098,default,closedlost,7003,false,Demo Creator 0013 - Expansion,840.0,2026-01-06 15:25:04,2026-01-19 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000099,default,closedwon,7001,false,Demo Creator 0099 - New plan,3940.0,2026-01-06 17:15:28,2026-03-02 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000100,default,closedlost,7004,false,Demo Creator 0095 - New plan,5450.0,2026-01-06 19:43:36,2026-02-16 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000101,default,closedlost,7001,false,Demo Creator 0098 - New plan,2600.0,2026-01-07 16:02:00,2026-01-26 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000102,default,closedlost,7003,false,Demo Creator 0102 - New plan,13450.0,2026-01-07 20:14:42,2026-02-09 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000103,default,closedlost,7003,false,Demo Creator 0097 - New plan,2850.0,2026-01-07 20:27:21,2026-02-09 00:00:00,newbusiness,Missing feature,product_usage,2026-11-01 00:00:00
+41000104,default,closedlost,7004,false,Demo Creator 0101 - New plan,1600.0,2026-01-08 18:19:25,2026-03-23 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000105,default,closedlost,7001,false,Demo Creator 0096 - New plan,14600.0,2026-01-08 18:58:10,2026-01-19 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000106,default,closedlost,7004,false,Demo Creator 0100 - New plan,17380.0,2026-01-09 14:43:16,2026-02-23 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000107,default,closedlost,7001,false,Demo Creator 0109 - New plan,4810.0,2026-01-12 13:30:58,2026-02-10 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000108,default,closedwon,7001,false,Demo Creator 0104 - New plan,28620.0,2026-01-12 14:14:54,2026-03-16 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000109,default,closedwon,7002,false,Demo Creator 0107 - New plan,10440.0,2026-01-12 15:21:46,2026-02-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000110,default,closedlost,7004,false,Demo Creator 0105 - New plan,2480.0,2026-01-12 15:22:27,2026-01-26 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000111,default,closedlost,7001,false,Demo Creator 0108 - New plan,10720.0,2026-01-13 14:07:51,2026-01-21 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000112,default,closedlost,7003,false,Demo Creator 0110 - New plan,6820.0,2026-01-16 14:24:40,2026-01-26 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000113,default,closedlost,7003,true,Demo Creator 0103 - New plan,1950.0,2026-01-16 16:20:28,2026-02-26 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000114,default,closedlost,7003,false,Demo Creator 0106 - New plan,22750.0,2026-01-16 21:04:53,2026-01-28 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000115,default,closedlost,7004,false,Demo Creator 0114 - New plan,10270.0,2026-01-19 17:15:24,2026-02-17 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000116,default,closedwon,7001,false,Demo Creator 0115 - New plan,13430.0,2026-01-20 13:37:27,2026-02-24 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000117,default,closedlost,7001,false,Demo Creator 0002 - Expansion,1400.0,2026-01-20 19:33:23,2026-02-02 00:00:00,existingbusiness,Missing feature,product_usage,2026-11-01 00:00:00
+41000118,default,closedwon,7003,false,Demo Creator 0007 - Expansion,6020.0,2026-01-20 21:10:22,2026-03-02 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000119,default,closedlost,7006,false,Demo Creator 0112 - New plan,3840.0,2026-01-20 21:17:29,2026-03-11 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000120,default,closedlost,7003,false,Demo Creator 0111 - New plan,8040.0,2026-01-21 13:41:37,2026-03-02 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000121,default,closedlost,7002,false,Demo Creator 0002 - Expansion,1490.0,2026-01-22 20:01:19,2026-01-26 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000122,default,closedlost,7004,false,Demo Creator 0014 - Expansion,850.0,2026-01-23 14:37:32,2026-02-11 00:00:00,existingbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000123,default,closedwon,7001,false,Demo Creator 0113 - New plan,2370.0,2026-01-23 20:13:23,2026-02-24 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000124,default,closedwon,7004,false,Demo Creator 0007 - Expansion,5190.0,2026-01-26 14:13:55,2026-01-21 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000125,default,closedlost,7003,false,Demo Creator 0117 - New plan,1970.0,2026-01-26 15:40:09,2026-02-09 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000126,default,closedlost,7002,false,Demo Creator 0122 - New plan,1730.0,2026-01-26 17:59:14,2026-01-30 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000127,default,closedlost,7001,false,Demo Creator 0126 - New plan,2010.0,2026-01-26 19:56:27,2026-03-06 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000128,default,closedwon,7001,false,Demo Creator 0038 - Expansion,520.0,2026-01-26 20:15:35,2026-02-10 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000129,default,closedwon,7002,false,Demo Creator 0007 - Expansion,7990.0,2026-01-27 14:03:54,2026-03-13 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000130,default,closedwon,7001,false,Demo Creator 0116 - New plan,4940.0,2026-01-27 14:05:27,2026-04-01 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000131,default,contractsent,7006,false,TEST deal 4 - please ignore,1.0,2026-01-27 15:00:00,2026-02-26 00:00:00,newbusiness,,,2026-11-01 00:00:00
+41000132,default,closedwon,7003,false,Demo Creator 0127 - New plan,22990.0,2026-01-27 15:12:04,2026-02-01 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000133,default,closedlost,7001,false,Demo Creator 0124 - New plan,29950.0,2026-01-27 19:43:51,2026-04-03 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000134,default,closedlost,7002,false,Demo Creator 0118 - New plan,17570.0,2026-01-28 17:31:41,2026-03-23 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000135,default,closedlost,7002,false,Demo Creator 0121 - New plan,3590.0,2026-01-28 18:31:22,2026-03-09 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000136,default,closedlost,7002,false,Demo Creator 0119 - New plan,12130.0,2026-01-29 13:03:48,2026-02-09 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000137,default,closedlost,7004,false,Demo Creator 0125 - New plan,1830.0,2026-01-29 13:53:32,2026-03-11 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000138,default,closedwon,7001,false,Demo Creator 0128 - New plan,25990.0,2026-01-29 17:49:45,2026-03-03 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000139,default,closedlost,7003,false,Demo Creator 0123 - New plan,1490.0,2026-01-30 17:46:38,2026-02-16 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000140,default,closedlost,7002,false,Demo Creator 0120 - New plan,10220.0,2026-01-30 21:54:59,2026-04-09 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000141,default,closedlost,7003,false,Demo Creator 0139 - New plan,2240.0,2026-02-02 13:45:27,2026-02-13 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000142,default,closedlost,7003,false,Demo Creator 0013 - Expansion,730.0,2026-02-02 18:31:20,2026-02-12 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000143,default,closedlost,7003,false,Demo Creator 0006 - Expansion,12820.0,2026-02-02 20:43:39,2026-02-16 00:00:00,existingbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000144,default,closedlost,7003,false,Demo Creator 0141 - New plan,1790.0,2026-02-03 13:24:34,2026-03-03 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000145,default,closedlost,7004,false,Demo Creator 0134 - New plan,4850.0,2026-02-03 15:35:44,2026-03-02 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000146,default,closedlost,7004,false,Demo Creator 0130 - New plan,1630.0,2026-02-03 18:19:12,2026-02-16 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000147,default,closedlost,7003,false,Demo Creator 0133 - New plan,1530.0,2026-02-03 19:08:27,2026-02-20 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000148,default,closedlost,7004,false,Demo Creator 0136 - New plan,8610.0,2026-02-03 21:10:35,2026-03-26 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000149,default,closedwon,7001,false,Demo Creator 0129 - New plan,30420.0,2026-02-04 15:43:23,2026-03-11 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000150,default,closedwon,7001,false,Demo Creator 0140 - New plan,15480.0,2026-02-05 14:58:13,2026-03-25 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000151,default,closedlost,7003,false,Demo Creator 0132 - New plan,25150.0,2026-02-05 15:27:24,2026-02-16 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000152,default,closedlost,7006,false,Demo Creator 0137 - New plan,15290.0,2026-02-05 18:34:48,2026-03-27 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000153,default,closedwon,7001,false,Demo Creator 0138 - New plan,2130.0,2026-02-06 15:06:32,2026-03-26 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000154,default,closedlost,7004,false,Demo Creator 0131 - New plan,3040.0,2026-02-06 15:31:11,2026-02-23 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000155,default,closedlost,7002,false,Demo Creator 0135 - New plan,3000.0,2026-02-06 16:15:15,2026-03-02 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000156,default,closedwon,7002,false,Demo Creator 0142 - New plan,1640.0,2026-02-06 16:17:41,2026-03-16 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000157,default,closedlost,7003,false,Demo Creator 0004 - Expansion,510.0,2026-02-06 20:23:01,2026-02-09 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000158,default,closedwon,7003,false,Demo Creator 0150 - New plan,1750.0,2026-02-09 17:33:44,2026-03-03 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000159,default,closedlost,7003,false,Demo Creator 0145 - New plan,10600.0,2026-02-09 18:45:33,2026-02-13 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000160,default,closedlost,7003,false,Demo Creator 0143 - New plan,27000.0,2026-02-09 18:53:27,2026-02-16 00:00:00,newbusiness,Timing,migration_request,2026-11-01 00:00:00
+41000161,default,closedwon,7004,false,Demo Creator 0148 - New plan,19180.0,2026-02-09 18:53:30,2026-03-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000162,default,closedlost,7001,true,Demo Creator 0151 - New plan,20070.0,2026-02-10 15:19:16,2026-04-06 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000163,default,closedwon,7003,false,Demo Creator 0146 - New plan,3520.0,2026-02-11 16:24:24,2026-04-03 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000164,default,closedwon,7002,false,Demo Creator 0147 - New plan,18650.0,2026-02-12 15:11:04,2026-04-06 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000165,default,closedlost,7003,false,Demo Creator 0149 - New plan,18890.0,2026-02-12 17:24:19,2026-03-09 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000166,default,closedlost,7002,false,Demo Creator 0006 - Expansion,12060.0,2026-02-12 21:20:54,2026-03-23 00:00:00,existingbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000167,default,closedwon,7003,false,Demo Creator 0144 - New plan,7530.0,2026-02-13 18:24:57,2026-03-10 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000168,default,closedlost,7004,false,Demo Creator 0159 - New plan,1500.0,2026-02-16 20:32:06,2026-04-03 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000169,default,closedlost,7004,false,Demo Creator 0156 - New plan,2260.0,2026-02-16 21:23:21,2026-03-04 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000170,default,closedlost,7003,false,Demo Creator 0153 - New plan,2650.0,2026-02-17 18:00:17,2026-02-25 00:00:00,newbusiness,Timing,product_usage,2026-11-01 00:00:00
+41000171,default,closedwon,7001,false,Demo Creator 0025 - Expansion,1750.0,2026-02-18 13:14:47,2026-04-08 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000172,default,closedlost,7003,false,Demo Creator 0163 - New plan,6130.0,2026-02-18 14:19:57,2026-04-01 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000173,default,closedlost,7001,false,Demo Creator 0165 - New plan,2520.0,2026-02-18 19:50:09,2026-03-02 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000174,default,closedlost,7001,false,Demo Creator 0154 - New plan,2590.0,2026-02-18 20:07:56,2026-05-14 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000175,default,closedlost,7003,false,Demo Creator 0157 - New plan,1720.0,2026-02-19 14:59:23,2026-03-27 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000176,default,closedlost,7001,false,Demo Creator 0161 - New plan,2310.0,2026-02-19 21:05:00,2026-02-26 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000177,default,closedlost,7001,false,Demo Creator 0152 - New plan,26320.0,2026-02-19 21:36:43,2026-03-30 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000178,default,closedwon,7003,false,Demo Creator 0155 - New plan,1950.0,2026-02-20 16:12:44,2026-04-24 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000179,default,closedwon,7002,false,Demo Creator 0160 - New plan,2270.0,2026-02-20 16:17:55,2026-03-20 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000180,default,closedlost,7002,false,Demo Creator 0158 - New plan,6370.0,2026-02-20 18:32:34,2026-03-02 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000181,default,closedwon,7001,false,Demo Creator 0164 - New plan,12900.0,2026-02-20 19:17:32,2026-03-13 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000182,default,closedlost,7003,false,Demo Creator 0162 - New plan,1870.0,2026-02-20 19:31:46,2026-03-11 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000183,default,closedlost,7001,false,Demo Creator 0004 - Expansion,640.0,2026-02-23 16:58:28,2026-03-16 00:00:00,existingbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000184,default,closedlost,7002,false,Demo Creator 0167 - New plan,16040.0,2026-02-23 19:30:59,2026-03-09 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000185,default,closedlost,7004,false,Demo Creator 0174 - New plan,2480.0,2026-02-23 21:28:40,2026-02-25 00:00:00,newbusiness,Missing feature,migration_request,2026-11-01 00:00:00
+41000186,default,closedlost,7001,false,Demo Creator 0166 - New plan,11040.0,2026-02-24 18:55:04,2026-04-21 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000187,default,closedlost,7004,false,Demo Creator 0169 - New plan,3140.0,2026-02-25 20:01:38,2026-03-17 00:00:00,newbusiness,No decision,migration_request,2026-11-01 00:00:00
+41000188,default,closedwon,7004,false,Demo Creator 0017 - Expansion,3230.0,2026-02-25 20:16:37,2026-03-27 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000189,default,closedlost,7004,false,Demo Creator 0172 - New plan,2590.0,2026-02-26 17:50:04,2026-04-20 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000190,default,closedwon,7001,false,Demo Creator 0171 - New plan,3490.0,2026-02-27 18:46:02,2026-04-07 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000191,default,closedlost,7002,false,Demo Creator 0173 - New plan,4050.0,2026-02-27 20:04:51,2026-03-09 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000192,default,closedwon,7004,false,Demo Creator 0170 - New plan,17350.0,2026-02-27 21:55:21,2026-04-06 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000193,default,closedlost,7004,false,Demo Creator 0168 - New plan,7950.0,2026-02-27 21:57:12,2026-03-17 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000194,default,closedwon,7002,false,Demo Creator 0175 - New plan,4460.0,2026-03-02 15:53:36,2026-02-25 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000195,default,closedlost,7001,false,Demo Creator 0176 - New plan,1960.0,2026-03-02 16:06:09,2026-03-09 00:00:00,newbusiness,No decision,migration_request,2026-11-01 00:00:00
+41000196,default,closedlost,7004,false,Demo Creator 0177 - New plan,2030.0,2026-03-02 19:07:38,2026-03-12 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000197,default,closedlost,7002,false,Demo Creator 0183 - New plan,3860.0,2026-03-02 20:36:02,2026-03-26 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000198,default,closedlost,7002,false,Demo Creator 0181 - New plan,5680.0,2026-03-03 19:57:04,2026-05-07 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000199,default,closedlost,7001,false,Demo Creator 0178 - New plan,6240.0,2026-03-03 20:44:24,2026-03-17 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000200,default,closedwon,7001,false,Demo Creator 0179 - New plan,2360.0,2026-03-04 17:47:39,2026-03-16 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000201,default,closedwon,7004,false,Demo Creator 0002 - Expansion,740.0,2026-03-05 20:03:02,2026-03-25 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000202,default,closedlost,7003,false,Demo Creator 0180 - New plan,31900.0,2026-03-06 18:45:55,2026-04-01 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000203,default,closedlost,7002,false,Demo Creator 0182 - New plan,,2026-03-06 21:44:14,2026-03-18 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000204,default,closedlost,7004,false,Demo Creator 0187 - New plan,1500.0,2026-03-09 14:24:33,2026-03-17 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000205,default,closedlost,7004,false,Demo Creator 0189 - New plan,2010.0,2026-03-09 15:21:19,2026-05-19 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000206,default,closedwon,7001,false,Demo Creator 0190 - New plan,15670.0,2026-03-10 19:08:46,2026-05-11 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000207,default,closedlost,7003,false,Demo Creator 0192 - New plan,10010.0,2026-03-11 14:49:39,2026-05-14 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000208,default,closedlost,7003,false,Demo Creator 0036 - Expansion,810.0,2026-03-11 17:36:56,2026-03-23 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000209,default,closedlost,7002,false,Demo Creator 0188 - New plan,,2026-03-11 19:04:46,2026-03-25 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000210,default,closedwon,7002,false,Demo Creator 0185 - New plan,13820.0,2026-03-12 17:56:59,2026-04-27 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000211,default,closedwon,7004,false,Demo Creator 0191 - New plan,14760.0,2026-03-12 17:58:49,2026-04-20 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000212,default,closedwon,7003,false,Demo Creator 0186 - New plan,6370.0,2026-03-13 15:40:58,2026-05-18 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000213,default,closedwon,7001,false,Demo Creator 0184 - New plan,20240.0,2026-03-13 18:19:26,2026-04-16 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000214,default,closedlost,7003,false,Demo Creator 0201 - New plan,17310.0,2026-03-16 13:34:31,2026-04-13 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000215,default,closedlost,7001,false,Demo Creator 0193 - New plan,10980.0,2026-03-16 19:27:38,2026-04-14 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000216,default,closedwon,7004,false,Demo Creator 0194 - New plan,2200.0,2026-03-17 14:03:07,2026-07-02 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000217,default,closedwon,7003,false,Demo Creator 0197 - New plan,3440.0,2026-03-18 14:10:13,2026-05-04 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000218,default,closedlost,7003,false,Demo Creator 0200 - New plan,,2026-03-18 16:12:18,2026-03-30 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000219,default,closedlost,7003,false,Demo Creator 0199 - New plan,7460.0,2026-03-19 17:21:43,2026-04-21 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000220,default,closedwon,7002,false,Demo Creator 0196 - New plan,2960.0,2026-03-20 13:43:46,2026-04-13 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000221,default,closedwon,7001,false,Demo Creator 0198 - New plan,2050.0,2026-03-20 19:08:38,2026-04-20 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000222,default,closedlost,7002,false,Demo Creator 0195 - New plan,2340.0,2026-03-20 21:54:29,2026-06-01 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000223,default,closedwon,7002,false,Demo Creator 0204 - New plan,3190.0,2026-03-24 14:00:02,2026-05-04 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000224,default,closedwon,7001,false,Demo Creator 0208 - New plan,14310.0,2026-03-24 16:17:14,2026-03-07 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000225,default,closedlost,7001,false,Demo Creator 0207 - New plan,20490.0,2026-03-24 17:11:07,2026-05-11 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000226,default,closedlost,7003,false,Demo Creator 0086 - Expansion,530.0,2026-03-25 14:11:02,2026-05-06 00:00:00,existingbusiness,Price,product_usage,2026-11-01 00:00:00
+41000227,default,closedlost,7002,false,Demo Creator 0205 - New plan,28680.0,2026-03-25 17:16:54,2026-05-06 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000228,default,closedlost,7002,false,Demo Creator 0213 - New plan,6190.0,2026-03-25 20:46:51,2026-04-27 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000229,default,closedlost,7001,false,Demo Creator 0212 - New plan,26710.0,2026-03-25 21:02:23,2026-06-02 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000230,default,closedlost,7003,false,Demo Creator 0063 - Expansion,2240.0,2026-03-25 21:43:55,2026-05-05 00:00:00,existingbusiness,Price,outbound,2026-11-01 00:00:00
+41000231,default,closedlost,7003,false,Demo Creator 0211 - New plan,2580.0,2026-03-26 13:43:25,2026-04-24 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000232,default,closedwon,7001,false,Demo Creator 0009 - Expansion,1000.0,2026-03-26 20:02:49,2026-04-27 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000233,default,closedlost,7003,false,Demo Creator 0210 - New plan,22170.0,2026-03-26 21:04:02,2026-04-13 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000234,default,closedlost,7002,false,Demo Creator 0214 - New plan,3160.0,2026-03-27 14:35:47,2026-04-13 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000235,default,closedwon,7003,false,Demo Creator 0209 - New plan,17710.0,2026-03-27 17:05:27,2026-05-04 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000236,default,closedwon,7006,false,Demo Creator 0206 - New plan,29580.0,2026-03-27 19:10:14,2026-05-23 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000237,default,closedwon,7004,false,Demo Creator 0202 - New plan,12090.0,2026-03-27 21:54:51,2026-04-29 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000238,default,closedlost,7002,false,Demo Creator 0203 - New plan,17380.0,2026-03-27 21:56:09,2026-04-22 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000239,default,closedlost,7004,false,Demo Creator 0219 - New plan,2430.0,2026-03-30 14:55:28,2026-06-15 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000240,default,closedlost,7003,false,Demo Creator 0215 - New plan,10120.0,2026-03-30 15:26:00,2026-05-21 00:00:00,newbusiness,Timing,migration_request,2026-11-01 00:00:00
+41000241,default,closedlost,7003,false,Demo Creator 0218 - New plan,14390.0,2026-03-30 15:26:58,2026-04-06 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000242,default,closedlost,7006,false,Demo Creator 0222 - New plan,1760.0,2026-03-30 16:49:21,2026-04-17 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000243,default,closedwon,7003,false,Demo Creator 0038 - Expansion,630.0,2026-03-31 13:15:51,2026-04-06 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000244,default,closedlost,7004,false,Demo Creator 0220 - New plan,1790.0,2026-03-31 19:32:14,2026-05-11 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000245,default,closedlost,7002,false,Demo Creator 0067 - Expansion,9050.0,2026-03-31 21:01:55,2026-04-07 00:00:00,existingbusiness,Price,product_usage,2026-11-01 00:00:00
+41000246,default,closedlost,7002,false,Demo Creator 0224 - New plan,1840.0,2026-04-01 13:15:30,2026-04-28 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000247,default,closedwon,7003,false,Demo Creator 0221 - New plan,9270.0,2026-04-02 20:59:15,2026-05-04 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000248,default,closedwon,7001,true,Demo Creator 0216 - New plan,3310.0,2026-04-03 14:47:29,2026-06-04 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000249,default,closedlost,7001,false,Demo Creator 0223 - New plan,13980.0,2026-04-03 19:36:15,2026-04-14 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000250,default,closedwon,7004,false,Demo Creator 0217 - New plan,1740.0,2026-04-03 21:35:36,2026-04-29 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000251,default,closedlost,7001,false,Demo Creator 0064 - Expansion,780.0,2026-04-06 15:29:01,2026-04-24 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000252,default,closedlost,7001,false,Demo Creator 0234 - New plan,27560.0,2026-04-06 20:40:06,2026-05-18 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000253,default,closedwon,7006,true,Demo Creator 0014 - Expansion,600.0,2026-04-07 16:03:59,2026-05-12 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000254,default,closedlost,7004,false,Demo Creator 0236 - New plan,26300.0,2026-04-07 19:09:21,2026-05-04 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000255,default,closedwon,7002,false,Demo Creator 0235 - New plan,3050.0,2026-04-08 21:00:01,2026-05-04 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000256,default,closedlost,7004,false,Demo Creator 0229 - New plan,2940.0,2026-04-09 16:57:31,2026-04-27 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000257,default,closedwon,7001,false,Demo Creator 0237 - New plan,3340.0,2026-04-09 17:32:01,2026-07-22 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000258,default,closedlost,7003,false,Demo Creator 0055 - Expansion,1730.0,2026-04-09 18:12:24,2026-05-12 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000259,default,closedwon,7001,false,Demo Creator 0231 - New plan,7610.0,2026-04-09 19:30:36,2026-06-16 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000260,default,closedlost,7002,false,Demo Creator 0226 - New plan,17290.0,2026-04-09 19:54:35,2026-06-08 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000261,default,closedlost,7003,false,Demo Creator 0225 - New plan,3530.0,2026-04-10 13:24:57,2026-05-29 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000262,default,closedlost,7003,false,Demo Creator 0233 - New plan,11870.0,2026-04-10 14:04:44,2026-05-11 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000263,default,closedlost,7002,false,Demo Creator 0232 - New plan,28670.0,2026-04-10 14:05:07,2026-04-16 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000264,default,closedwon,7001,false,Demo Creator 0228 - New plan,20700.0,2026-04-10 17:15:33,2026-04-24 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000265,default,closedlost,7001,false,Demo Creator 0230 - New plan,1590.0,2026-04-10 21:10:07,2026-04-28 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000266,default,closedlost,7002,false,Demo Creator 0227 - New plan,3310.0,2026-04-10 21:46:05,2026-04-23 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000267,default,closedwon,7002,false,Demo Creator 0242 - New plan,9210.0,2026-04-14 13:07:52,2026-05-13 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000268,default,closedlost,7001,false,Demo Creator 0239 - New plan,18720.0,2026-04-14 16:01:52,2026-05-29 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000269,default,closedlost,7001,false,Demo Creator 0238 - New plan,,2026-04-14 17:01:24,2026-04-20 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000270,default,closedwon,7002,false,Demo Creator 0245 - New plan,27230.0,2026-04-14 19:59:07,2026-06-01 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000271,default,closedwon,7001,false,Demo Creator 0243 - New plan,2140.0,2026-04-14 20:47:20,2026-06-10 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000272,default,closedwon,7001,false,Demo Creator 0246 - New plan,1820.0,2026-04-14 21:35:24,2026-05-11 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000273,default,closedlost,7001,false,Demo Creator 0240 - New plan,30610.0,2026-04-14 21:47:09,2026-06-04 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000274,default,closedlost,7002,false,Demo Creator 0241 - New plan,21990.0,2026-04-16 20:00:11,2026-05-25 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000275,default,closedlost,7003,false,Demo Creator 0248 - New plan,4500.0,2026-04-17 15:56:12,2026-04-22 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000276,default,closedlost,7002,false,Demo Creator 0247 - New plan,14100.0,2026-04-17 19:05:12,2026-04-24 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000277,default,closedwon,7001,false,Demo Creator 0244 - New plan,15750.0,2026-04-17 21:37:29,2026-05-15 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000278,default,closedwon,7002,false,Demo Creator 0249 - New plan,1780.0,2026-04-20 14:50:07,2026-05-11 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000279,default,closedlost,7002,false,Demo Creator 0251 - New plan,2160.0,2026-04-20 19:37:46,2026-05-04 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000280,default,closedwon,7002,false,Demo Creator 0086 - Expansion,840.0,2026-04-21 15:14:31,2026-05-14 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000281,default,closedlost,7002,false,Demo Creator 0250 - New plan,9850.0,2026-04-21 16:21:05,2026-06-15 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000282,default,closedlost,7002,false,Demo Creator 0014 - Expansion,980.0,2026-04-22 19:24:42,2026-05-15 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000283,default,presentationscheduled,7006,false,TEST deal 3 - please ignore,999999.0,2026-04-23 15:00:00,2026-05-23 00:00:00,newbusiness,,,2026-11-01 00:00:00
+41000284,default,closedlost,7002,false,Demo Creator 0252 - New plan,20010.0,2026-04-23 17:08:47,2026-04-28 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000285,default,closedwon,7006,false,Demo Creator 0253 - New plan,1750.0,2026-04-27 18:41:28,2026-05-29 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000286,default,closedwon,7004,false,Demo Creator 0007 - Expansion,7070.0,2026-04-28 14:03:06,2026-06-04 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000287,default,closedwon,7003,false,Demo Creator 0258 - New plan,9610.0,2026-04-28 14:53:16,2026-05-28 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000288,default,closedwon,7002,false,Demo Creator 0107 - Expansion,3870.0,2026-04-28 14:54:53,2026-05-08 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000289,default,closedlost,7002,false,Demo Creator 0255 - New plan,3540.0,2026-04-29 16:52:22,2026-05-28 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000290,default,closedlost,7001,false,Demo Creator 0257 - New plan,,2026-04-29 21:12:34,2026-05-05 00:00:00,newbusiness,No decision,migration_request,2026-11-01 00:00:00
+41000291,default,closedwon,7001,false,Demo Creator 0033 - Expansion,1110.0,2026-04-30 14:47:33,2026-05-14 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000292,default,closedwon,7002,false,Demo Creator 0254 - New plan,22820.0,2026-04-30 21:41:49,2026-05-10 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000293,default,closedlost,7002,false,Demo Creator 0256 - New plan,10970.0,2026-05-01 20:03:52,2026-10-09 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000294,default,closedlost,7004,false,Demo Creator 0269 - New plan,11740.0,2026-05-04 13:34:24,2026-07-21 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000295,default,closedlost,7004,false,Demo Creator 0268 - New plan,25200.0,2026-05-04 13:54:20,2026-05-18 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000296,default,closedwon,7002,false,Demo Creator 0259 - New plan,4630.0,2026-05-04 14:13:49,2026-06-04 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000297,default,closedwon,7004,false,Demo Creator 0271 - New plan,14510.0,2026-05-04 19:05:27,2026-06-23 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000298,default,closedwon,7002,false,Demo Creator 0262 - New plan,1480.0,2026-05-04 20:39:24,2026-07-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000299,default,closedwon,7001,false,Demo Creator 0270 - New plan,1780.0,2026-05-05 21:40:32,2026-05-29 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000300,default,closedlost,7003,false,Demo Creator 0265 - New plan,10790.0,2026-05-06 18:16:07,2026-05-18 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000301,default,closedlost,7001,false,Demo Creator 0266 - New plan,20550.0,2026-05-06 18:39:10,2026-05-25 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000302,default,closedwon,7004,false,Demo Creator 0267 - New plan,14990.0,2026-05-06 21:12:17,2026-07-21 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000303,default,closedwon,7001,false,Demo Creator 0129 - Expansion,7750.0,2026-05-07 16:14:27,2026-06-03 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000304,default,closedwon,7004,false,Demo Creator 0002 - Expansion,1220.0,2026-05-07 16:48:13,2026-05-22 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000305,default,closedwon,7002,false,Demo Creator 0260 - New plan,5580.0,2026-05-08 17:02:24,2026-06-04 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000306,default,closedlost,7001,false,Demo Creator 0261 - New plan,13170.0,2026-05-08 19:29:02,2026-05-18 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000307,default,closedlost,7002,false,Demo Creator 0263 - New plan,11080.0,2026-05-08 20:13:21,2026-06-19 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000308,default,closedwon,7001,false,Demo Creator 0264 - New plan,8730.0,2026-05-08 21:52:50,2026-06-15 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000309,default,closedwon,7004,false,Demo Creator 0279 - New plan,6290.0,2026-05-11 21:41:25,2026-07-13 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000310,default,closedwon,7002,false,Demo Creator 0273 - New plan,1540.0,2026-05-12 14:21:06,2026-06-26 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000311,default,closedlost,7003,false,Demo Creator 0274 - New plan,14070.0,2026-05-12 17:35:38,2026-05-21 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000312,default,closedwon,7004,false,Demo Creator 0275 - New plan,18700.0,2026-05-12 17:38:34,2026-05-26 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000313,default,closedwon,7006,false,Demo Creator 0276 - New plan,12140.0,2026-05-12 18:13:39,2026-06-26 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000314,default,closedwon,7002,false,Demo Creator 0069 - Expansion,470.0,2026-05-13 15:03:37,2026-05-13 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000315,default,closedwon,7001,false,Demo Creator 0280 - New plan,4800.0,2026-05-13 18:06:20,2026-06-22 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000316,default,closedlost,7002,false,Demo Creator 0127 - Expansion,5920.0,2026-05-14 15:58:35,2026-05-19 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000317,default,closedwon,7006,false,Demo Creator 0272 - New plan,25020.0,2026-05-14 16:04:00,2026-06-11 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000318,default,closedwon,7002,false,Demo Creator 0033 - Expansion,1120.0,2026-05-14 17:07:59,2026-07-08 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000319,default,closedlost,7004,false,Demo Creator 0278 - New plan,29680.0,2026-05-14 19:43:04,2026-06-10 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000320,default,closedlost,7001,false,Demo Creator 0277 - New plan,4540.0,2026-05-15 13:53:39,2026-06-22 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000321,default,closedlost,7001,false,Demo Creator 0284 - New plan,4370.0,2026-05-18 15:09:01,2026-06-10 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000322,default,closedwon,7002,false,Demo Creator 0283 - New plan,1840.0,2026-05-18 15:35:32,2026-06-10 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000323,default,closedwon,7006,false,Demo Creator 0285 - New plan,2790.0,2026-05-18 15:58:20,2026-06-15 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000324,default,closedlost,7002,false,Demo Creator 0286 - New plan,1660.0,2026-05-18 17:11:35,2026-07-21 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000325,default,closedwon,7002,false,Demo Creator 0282 - New plan,7710.0,2026-05-22 14:22:57,2026-07-06 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000326,default,closedlost,7002,false,Demo Creator 0287 - New plan,6490.0,2026-05-22 19:41:23,2026-06-03 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000327,default,closedwon,7002,false,Demo Creator 0281 - New plan,19110.0,2026-05-22 20:14:19,2026-06-05 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000328,default,closedlost,7002,false,Demo Creator 0290 - New plan,8210.0,2026-05-25 18:58:32,2026-06-12 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000329,default,closedlost,7003,false,Demo Creator 0027 - Expansion,5020.0,2026-05-28 13:28:29,2026-06-01 00:00:00,existingbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000330,default,closedlost,7002,false,Demo Creator 0288 - New plan,2070.0,2026-05-28 15:14:59,2026-07-13 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000331,default,closedlost,7001,false,Demo Creator 0289 - New plan,4050.0,2026-05-29 15:55:22,2026-06-10 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000332,default,closedlost,7004,false,Demo Creator 0292 - New plan,19340.0,2026-06-01 15:48:21,2026-07-06 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000333,default,closedwon,7001,false,Demo Creator 0294 - New plan,5940.0,2026-06-02 13:17:32,2026-05-14 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000334,default,appointmentscheduled,7006,false,TEST deal 2 - please ignore,1.0,2026-06-02 15:00:00,2026-07-02 00:00:00,newbusiness,,,2026-11-01 00:00:00
+41000335,default,closedlost,7006,false,Demo Creator 0293 - New plan,12790.0,2026-06-02 17:41:53,2026-08-06 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000336,default,closedlost,7002,false,Demo Creator 0295 - New plan,24450.0,2026-06-03 18:10:47,2026-07-15 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000337,default,closedwon,7002,false,Demo Creator 0144 - Expansion,2600.0,2026-06-04 17:56:13,2026-06-26 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000338,default,closedlost,7002,false,Demo Creator 0291 - New plan,22580.0,2026-06-05 15:39:21,2026-07-13 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000339,default,closedlost,7001,false,Demo Creator 0303 - New plan,20790.0,2026-06-08 14:28:56,2026-08-03 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000340,default,closedlost,7002,false,Demo Creator 0297 - New plan,1490.0,2026-06-08 21:53:03,2026-06-29 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000341,default,closedwon,7002,false,Demo Creator 0140 - Expansion,5340.0,2026-06-09 13:59:44,2026-05-31 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000342,default,closedwon,7001,false,Demo Creator 0298 - New plan,2860.0,2026-06-09 15:15:05,2026-07-06 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000343,default,closedlost,7002,false,Demo Creator 0296 - New plan,4420.0,2026-06-09 21:39:49,2026-07-02 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000344,default,closedwon,7001,false,Demo Creator 0304 - New plan,1660.0,2026-06-10 16:31:42,2026-08-10 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000345,default,closedlost,7001,false,Demo Creator 0299 - New plan,2100.0,2026-06-10 18:17:37,2026-07-31 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000346,default,closedwon,7002,false,Demo Creator 0300 - New plan,1400.0,2026-06-10 20:01:19,2026-07-06 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000347,default,closedwon,7001,false,Demo Creator 0302 - New plan,20490.0,2026-06-10 21:11:04,2026-08-31 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000348,default,closedwon,7001,false,Demo Creator 0116 - Expansion,1970.0,2026-06-11 21:12:28,2026-07-09 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000349,default,closedwon,7002,false,Demo Creator 0148 - Expansion,3700.0,2026-06-11 21:44:05,2026-07-03 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000350,default,closedwon,7004,true,Demo Creator 0301 - New plan,2590.0,2026-06-12 16:18:01,2026-08-18 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000351,default,closedlost,7004,false,Demo Creator 0305 - New plan,25110.0,2026-06-12 17:12:36,2026-06-24 00:00:00,newbusiness,Timing,outbound,2026-11-01 00:00:00
+41000352,default,closedwon,7002,false,Demo Creator 0015 - Expansion,780.0,2026-06-12 18:48:42,2026-07-13 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000353,default,closedlost,7002,false,Demo Creator 0316 - New plan,3750.0,2026-06-15 18:09:26,2026-06-25 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000354,default,closedwon,7004,false,Demo Creator 0002 - Expansion,1140.0,2026-06-15 20:09:39,2026-07-08 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000355,default,closedlost,7001,false,Demo Creator 0315 - New plan,3890.0,2026-06-16 15:06:47,2026-07-13 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000356,default,closedlost,7004,false,Demo Creator 0312 - New plan,8210.0,2026-06-16 17:09:54,2026-07-22 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000357,default,closedlost,7001,false,Demo Creator 0317 - New plan,11720.0,2026-06-16 17:57:59,2026-08-07 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000358,default,closedwon,7001,false,Demo Creator 0310 - New plan,4430.0,2026-06-16 18:21:54,2026-07-24 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000359,default,closedwon,7005,false,Demo Creator 0311 - New plan,4920.0,2026-06-16 19:35:58,2026-07-27 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000360,default,closedwon,7001,false,Demo Creator 0314 - New plan,15900.0,2026-06-16 21:12:01,2026-07-10 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000361,default,closedlost,7006,false,Demo Creator 0309 - New plan,2220.0,2026-06-17 15:22:13,2026-08-12 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000362,default,closedlost,7004,false,Demo Creator 0307 - New plan,22050.0,2026-06-17 20:20:51,2026-07-17 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000363,default,closedlost,7005,false,Demo Creator 0306 - New plan,1950.0,2026-06-17 21:29:18,2026-06-22 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000364,default,closedlost,7004,false,Demo Creator 0313 - New plan,16120.0,2026-06-18 14:46:59,2026-07-31 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000365,default,closedwon,7002,true,Demo Creator 0308 - New plan,18790.0,2026-06-18 21:44:23,2026-07-31 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000366,default,closedwon,7005,false,Demo Creator 0184 - Expansion,11400.0,2026-06-19 14:21:13,2026-06-03 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000367,default,closedwon,7001,false,Demo Creator 0324 - New plan,15720.0,2026-06-22 20:38:03,2026-07-15 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000368,default,closedlost,7005,false,Demo Creator 0327 - New plan,2250.0,2026-06-23 14:31:05,2026-07-20 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000369,default,closedwon,7001,false,Demo Creator 0328 - New plan,3970.0,2026-06-23 20:45:26,2026-08-03 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000370,default,closedlost,7002,false,Demo Creator 0322 - New plan,12400.0,2026-06-24 15:08:32,2026-07-06 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000371,default,closedlost,7002,false,Demo Creator 0326 - New plan,1770.0,2026-06-24 15:12:36,2026-07-30 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000372,default,closedwon,7001,false,Demo Creator 0006 - Expansion,5930.0,2026-06-24 16:49:14,2026-07-16 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000373,default,closedlost,7001,false,Demo Creator 0321 - New plan,15030.0,2026-06-24 17:30:22,2026-07-29 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000374,default,closedwon,7004,false,Demo Creator 0128 - Expansion,10620.0,2026-06-24 17:43:01,2026-07-20 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000375,default,closedlost,7004,false,Demo Creator 0325 - New plan,16980.0,2026-06-25 15:18:28,2026-07-14 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000376,default,closedlost,7005,false,Demo Creator 0318 - New plan,6900.0,2026-06-25 18:21:23,2026-08-07 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000377,default,closedwon,7002,false,Demo Creator 0320 - New plan,13840.0,2026-06-25 19:36:59,2026-08-31 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000378,default,closedlost,7002,false,Demo Creator 0319 - New plan,3720.0,2026-06-26 16:31:50,2026-09-10 00:00:00,newbusiness,Missing feature,migration_request,2026-11-01 00:00:00
+41000379,default,closedwon,7004,false,Demo Creator 0329 - New plan,2040.0,2026-06-26 17:24:50,2026-08-10 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000380,default,closedlost,7002,false,Demo Creator 0323 - New plan,3920.0,2026-06-26 18:20:30,2026-07-29 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000381,default,closedwon,7002,false,Demo Creator 0144 - Expansion,3140.0,2026-06-26 20:27:27,2026-07-07 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000382,default,closedlost,7004,false,Demo Creator 0338 - New plan,1750.0,2026-06-29 13:21:43,2026-09-24 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000383,default,closedlost,7004,false,Demo Creator 0339 - New plan,13340.0,2026-06-29 14:59:06,2026-07-13 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000384,default,closedwon,7005,false,Demo Creator 0336 - New plan,11710.0,2026-06-29 18:41:16,2026-08-17 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000385,default,closedlost,7005,false,Demo Creator 0340 - New plan,1970.0,2026-06-29 18:50:16,2026-07-08 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000386,default,closedlost,7001,false,Demo Creator 0334 - New plan,24770.0,2026-06-30 14:36:05,2026-08-11 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000387,default,closedwon,7002,false,Demo Creator 0342 - New plan,2190.0,2026-06-30 16:08:24,2026-08-03 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000388,default,closedwon,7002,false,Demo Creator 0335 - New plan,6310.0,2026-06-30 19:10:31,2026-08-17 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000389,default,closedlost,7004,false,Demo Creator 0337 - New plan,2750.0,2026-07-01 21:34:40,2026-08-18 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000390,default,closedwon,7002,false,Demo Creator 0116 - Expansion,2290.0,2026-07-02 19:36:45,2026-07-27 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000391,default,closedwon,7004,false,Demo Creator 0333 - New plan,2930.0,2026-07-03 13:01:01,2026-08-10 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000392,default,closedwon,7001,false,Demo Creator 0343 - New plan,3360.0,2026-07-03 14:01:03,2026-09-07 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000393,default,closedlost,7001,false,Demo Creator 0331 - New plan,4780.0,2026-07-03 14:10:55,2026-07-14 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000394,default,closedlost,7001,false,Demo Creator 0332 - New plan,4060.0,2026-07-03 15:43:15,2026-07-29 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000395,default,closedlost,7005,false,Demo Creator 0330 - New plan,2700.0,2026-07-03 16:29:25,2026-08-04 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000396,default,closedwon,7002,false,Demo Creator 0191 - Expansion,4340.0,2026-07-03 18:14:21,2026-08-19 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000397,default,closedwon,7002,false,Demo Creator 0341 - New plan,3210.0,2026-07-03 18:18:36,2026-10-12 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000398,default,closedlost,7006,false,Demo Creator 0346 - New plan,7990.0,2026-07-06 20:16:24,2026-07-20 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000399,default,closedlost,7004,false,Demo Creator 0354 - New plan,9870.0,2026-07-07 20:19:41,2026-08-10 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000400,default,closedlost,7004,false,Demo Creator 0356 - New plan,6710.0,2026-07-08 15:33:47,2026-08-17 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000401,default,closedlost,7005,false,Demo Creator 0355 - New plan,2930.0,2026-07-08 20:52:36,2026-07-31 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000402,default,closedlost,7001,false,Demo Creator 0348 - New plan,6520.0,2026-07-08 20:54:36,2026-07-27 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000403,default,closedlost,7004,false,Demo Creator 0351 - New plan,10600.0,2026-07-08 21:07:27,2026-07-28 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000404,default,closedlost,7005,false,Demo Creator 0344 - New plan,21940.0,2026-07-08 21:13:49,2026-08-17 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000405,default,closedlost,7002,false,Demo Creator 0349 - New plan,3270.0,2026-07-08 21:48:29,2026-08-21 00:00:00,newbusiness,Missing feature,product_usage,2026-11-01 00:00:00
+41000406,default,closedlost,7004,false,Demo Creator 0350 - New plan,1960.0,2026-07-09 13:09:24,2026-07-27 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000407,default,closedwon,7006,false,Demo Creator 0345 - New plan,4420.0,2026-07-09 16:02:54,2026-08-05 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000408,default,closedlost,7002,false,Demo Creator 0357 - New plan,6590.0,2026-07-09 19:48:43,2026-08-17 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000409,default,closedlost,7005,false,Demo Creator 0347 - New plan,2540.0,2026-07-09 21:37:01,2026-07-23 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000410,default,closedwon,7002,false,Demo Creator 0155 - Expansion,750.0,2026-07-10 13:26:22,2026-08-04 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000411,default,closedwon,7001,false,Demo Creator 0353 - New plan,20530.0,2026-07-10 14:45:10,2026-09-07 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000412,default,closedwon,7005,false,Demo Creator 0352 - New plan,5160.0,2026-07-10 15:08:30,2026-09-02 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000413,default,closedlost,7005,false,Demo Creator 0368 - New plan,4920.0,2026-07-14 15:14:51,2026-08-31 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000414,default,closedwon,7002,false,Demo Creator 0359 - New plan,6190.0,2026-07-14 20:30:26,2026-08-12 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000415,default,closedlost,7001,false,Demo Creator 0364 - New plan,14560.0,2026-07-15 15:15:36,2026-08-14 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000416,default,closedlost,7001,false,Demo Creator 0361 - New plan,1890.0,2026-07-15 16:58:13,2026-07-20 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000417,default,closedlost,7002,false,Demo Creator 0360 - New plan,9950.0,2026-07-16 19:47:37,2026-09-23 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000418,default,closedlost,7004,false,Demo Creator 0362 - New plan,2830.0,2026-07-16 20:36:31,2026-08-06 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000419,default,closedlost,7005,false,Demo Creator 0366 - New plan,9400.0,2026-07-16 20:50:16,2026-08-03 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000420,default,closedwon,7001,false,Demo Creator 0363 - New plan,2440.0,2026-07-17 15:52:16,2026-08-13 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000421,default,closedwon,7001,false,Demo Creator 0171 - Expansion,1330.0,2026-07-17 16:05:55,2026-08-17 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000422,default,closedlost,7001,false,Demo Creator 0365 - New plan,4390.0,2026-07-17 18:13:38,2026-08-24 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000423,default,closedwon,7004,false,Demo Creator 0367 - New plan,3760.0,2026-07-17 20:08:03,2026-08-25 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000424,default,closedlost,7005,false,Demo Creator 0358 - New plan,26030.0,2026-07-17 20:37:15,2026-07-29 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000425,default,closedlost,7006,false,Demo Creator 0376 - New plan,3010.0,2026-07-20 20:08:16,2026-08-24 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000426,default,closedlost,7002,false,Demo Creator 0370 - New plan,4570.0,2026-07-21 15:46:37,2026-09-30 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000427,default,closedlost,7005,false,Demo Creator 0198 - Expansion,520.0,2026-07-21 16:06:40,2026-08-17 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000428,default,closedlost,7002,false,Demo Creator 0371 - New plan,26880.0,2026-07-21 18:16:34,2026-07-28 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000429,default,closedwon,7001,false,Demo Creator 0171 - Expansion,870.0,2026-07-21 19:07:31,2026-08-17 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000430,default,closedlost,7002,false,Demo Creator 0369 - New plan,27860.0,2026-07-21 21:09:03,2026-08-24 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000431,default,closedlost,7004,false,Demo Creator 0373 - New plan,8940.0,2026-07-21 21:20:14,2026-09-11 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000432,default,closedwon,7004,false,Demo Creator 0374 - New plan,4760.0,2026-07-22 18:39:03,2026-08-20 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000433,default,closedlost,7001,false,Demo Creator 0372 - New plan,10780.0,2026-07-22 21:51:12,2026-10-01 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000434,default,closedlost,7002,false,Demo Creator 0377 - New plan,25830.0,2026-07-23 13:54:24,2026-09-01 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000435,default,closedwon,7004,false,Demo Creator 0038 - Expansion,800.0,2026-07-24 16:27:26,2026-08-28 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000436,default,closedlost,7001,false,Demo Creator 0375 - New plan,3310.0,2026-07-24 21:46:04,2026-07-30 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000437,default,closedlost,7002,false,Demo Creator 0386 - New plan,9250.0,2026-07-27 14:26:22,2026-09-18 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000438,default,closedwon,7002,false,Demo Creator 0384 - New plan,1440.0,2026-07-27 14:37:12,2026-08-27 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000439,default,closedlost,7004,false,Demo Creator 0067 - Expansion,6120.0,2026-07-27 15:05:57,2026-08-04 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000440,default,closedwon,7001,false,Demo Creator 0378 - New plan,9380.0,2026-07-27 16:13:00,2026-09-07 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000441,default,closedlost,7005,false,Demo Creator 0383 - New plan,3790.0,2026-07-27 20:57:38,2026-08-04 00:00:00,newbusiness,Timing,product_usage,2026-11-01 00:00:00
+41000442,default,closedlost,7004,false,Demo Creator 0388 - New plan,22330.0,2026-07-27 21:55:34,2026-08-24 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000443,default,closedlost,7004,false,Demo Creator 0380 - New plan,3330.0,2026-07-28 14:40:56,2026-08-20 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000444,default,closedlost,7005,false,Demo Creator 0382 - New plan,,2026-07-28 15:46:32,2026-08-04 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000445,default,closedwon,7004,false,Demo Creator 0069 - Expansion,850.0,2026-07-28 16:16:20,2026-07-31 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000446,default,closedlost,7001,false,Demo Creator 0385 - New plan,24120.0,2026-07-28 17:29:23,2026-07-31 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000447,default,closedlost,7006,false,Demo Creator 0379 - New plan,19290.0,2026-07-28 19:58:55,2026-09-09 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000448,default,closedlost,7004,false,Demo Creator 0381 - New plan,9490.0,2026-07-30 13:50:05,2026-08-11 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000449,default,closedlost,7001,false,Demo Creator 0387 - New plan,5680.0,2026-07-30 18:57:22,2026-08-24 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000450,default,closedwon,7002,false,Demo Creator 0393 - New plan,2050.0,2026-08-03 15:52:43,2026-08-28 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000451,default,closedwon,7001,false,Demo Creator 0397 - New plan,26020.0,2026-08-03 16:39:29,2026-07-21 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000452,default,closedlost,7002,false,Demo Creator 0389 - New plan,5070.0,2026-08-03 19:50:04,2026-09-18 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000453,default,closedlost,7005,false,Demo Creator 0185 - Expansion,4840.0,2026-08-04 14:51:39,2026-08-17 00:00:00,existingbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000454,default,closedlost,7001,false,Demo Creator 0391 - New plan,13620.0,2026-08-04 18:15:49,2026-09-21 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000455,default,closedlost,7005,false,Demo Creator 0394 - New plan,2220.0,2026-08-05 20:53:52,2026-09-08 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000456,default,closedlost,7005,false,Demo Creator 0390 - New plan,6400.0,2026-08-05 21:22:49,2026-08-14 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000457,default,closedlost,7002,false,Demo Creator 0399 - New plan,11670.0,2026-08-06 17:00:36,2026-09-02 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000458,default,closedlost,7005,false,Demo Creator 0398 - New plan,5870.0,2026-08-06 17:48:29,2026-08-21 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000459,default,closedlost,7002,false,Demo Creator 0396 - New plan,2690.0,2026-08-07 15:27:23,2026-09-21 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000460,default,closedlost,7005,false,Demo Creator 0395 - New plan,30210.0,2026-08-07 17:48:12,2026-10-28 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000461,default,closedwon,7002,false,Demo Creator 0392 - New plan,8570.0,2026-08-07 19:23:21,2026-09-21 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000462,default,closedlost,7006,false,Demo Creator 0401 - New plan,7830.0,2026-08-10 16:29:43,2026-08-25 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000463,default,closedlost,7005,false,Demo Creator 0407 - New plan,12140.0,2026-08-10 21:23:44,2026-09-29 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000464,default,closedlost,7004,false,Demo Creator 0405 - New plan,11940.0,2026-08-11 13:31:12,2026-09-25 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000465,default,closedlost,7002,false,Demo Creator 0408 - New plan,1710.0,2026-08-11 15:01:45,2026-08-24 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000466,default,closedwon,7001,false,Demo Creator 0402 - New plan,4110.0,2026-08-11 15:16:39,2026-09-14 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000467,default,closedwon,7001,false,Demo Creator 0400 - New plan,20250.0,2026-08-11 18:30:49,2026-10-01 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000468,default,closedlost,7002,false,Demo Creator 0406 - New plan,1730.0,2026-08-12 17:03:17,2026-09-09 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000469,default,closedwon,7004,false,Demo Creator 0403 - New plan,11890.0,2026-08-12 19:32:21,2026-09-21 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000470,default,qualifiedtobuy,7002,false,Demo Creator 0404 - New plan,5100.0,2026-08-12 21:02:42,2026-08-31 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000471,default,closedlost,7001,false,Demo Creator 0116 - Expansion,1660.0,2026-08-14 16:42:03,2026-08-31 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000472,default,closedlost,7001,false,Demo Creator 0410 - New plan,17180.0,2026-08-17 20:33:02,2026-09-09 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000473,default,closedwon,7005,false,Demo Creator 0129 - Expansion,7460.0,2026-08-18 18:19:36,2026-09-11 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000474,default,closedlost,7001,false,Demo Creator 0417 - New plan,1700.0,2026-08-18 20:36:44,2026-09-07 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000475,default,closedlost,7001,false,Demo Creator 0413 - New plan,9120.0,2026-08-20 14:26:49,2026-10-02 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000476,default,closedwon,7001,false,Demo Creator 0414 - New plan,5900.0,2026-08-20 16:03:40,2026-09-01 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000477,default,closedlost,7005,false,Demo Creator 0415 - New plan,1540.0,2026-08-21 13:12:27,2026-09-22 00:00:00,newbusiness,Missing feature,outbound,2026-11-01 00:00:00
+41000478,default,qualifiedtobuy,7001,false,Demo Creator 0409 - New plan,2220.0,2026-08-21 13:23:16,2026-09-14 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000479,default,closedwon,7005,false,Demo Creator 0416 - New plan,5310.0,2026-08-21 17:34:24,2026-09-22 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000480,default,closedwon,7004,false,Demo Creator 0411 - New plan,3410.0,2026-08-21 19:43:51,2026-09-21 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000481,default,closedlost,7004,false,Demo Creator 0412 - New plan,1750.0,2026-08-21 21:25:02,2026-10-02 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000482,default,closedlost,7005,false,Demo Creator 0421 - New plan,,2026-08-24 16:11:22,2026-08-31 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000483,default,closedlost,7001,false,Demo Creator 0422 - New plan,31650.0,2026-08-24 17:28:39,2026-08-31 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000484,default,closedwon,7002,false,Demo Creator 0419 - New plan,16950.0,2026-08-26 15:48:39,2026-10-09 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000485,default,closedwon,7002,false,Demo Creator 0420 - New plan,6660.0,2026-08-27 14:51:39,2026-10-05 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000486,default,closedlost,7004,false,Demo Creator 0418 - New plan,15620.0,2026-08-27 20:49:50,2026-09-11 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000487,default,closedlost,7002,false,Demo Creator 0055 - Expansion,3180.0,2026-08-28 15:25:21,2026-09-22 00:00:00,existingbusiness,Price,product_usage,2026-11-01 00:00:00
+41000488,default,presentationscheduled,7004,false,Demo Creator 0423 - New plan,2580.0,2026-08-28 21:10:45,2026-09-08 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000489,default,closedwon,7001,false,Demo Creator 0424 - New plan,7740.0,2026-08-28 21:13:43,2026-10-05 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000490,default,presentationscheduled,7004,false,Demo Creator 0426 - New plan,20260.0,2026-08-31 15:02:08,2026-09-17 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000491,default,closedlost,7001,false,Demo Creator 0432 - New plan,2280.0,2026-08-31 18:44:20,2026-09-16 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000492,default,closedwon,7004,false,Demo Creator 0429 - New plan,14870.0,2026-09-01 14:39:49,2026-10-26 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000493,default,closedlost,7006,false,Demo Creator 0433 - New plan,19000.0,2026-09-03 15:50:32,2026-09-21 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000494,default,presentationscheduled,7001,false,Demo Creator 0428 - New plan,18050.0,2026-09-03 20:27:42,2026-11-11 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000495,default,closedlost,7001,false,Demo Creator 0425 - New plan,12610.0,2026-09-03 20:53:07,2026-09-24 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000496,default,closedlost,7004,false,Demo Creator 0430 - New plan,2960.0,2026-09-04 19:02:08,2026-10-05 00:00:00,newbusiness,No decision,product_usage,2026-11-01 00:00:00
+41000497,default,closedwon,7001,false,Demo Creator 0431 - New plan,13120.0,2026-09-04 19:45:22,2026-10-12 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000498,default,closedwon,7002,false,Demo Creator 0427 - New plan,10760.0,2026-09-04 20:15:07,2026-10-05 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000499,default,closedlost,7005,false,Demo Creator 0434 - New plan,6410.0,2026-09-07 14:38:02,2026-09-14 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000500,default,contractsent,7001,false,Demo Creator 0441 - New plan,2010.0,2026-09-08 14:49:26,2026-09-30 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000501,default,closedlost,7005,false,Demo Creator 0436 - New plan,16430.0,2026-09-09 17:55:44,2026-10-09 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000502,default,closedlost,7002,false,Demo Creator 0439 - New plan,16180.0,2026-09-09 19:45:29,2026-10-06 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000503,default,closedwon,7004,false,Demo Creator 0443 - New plan,18510.0,2026-09-09 21:58:11,2026-10-13 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000504,default,closedlost,7001,false,Demo Creator 0440 - New plan,,2026-09-10 13:28:49,2026-09-24 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000505,default,closedwon,7002,false,Demo Creator 0435 - New plan,12050.0,2026-09-10 14:04:48,2026-10-19 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000506,default,closedlost,7001,false,Demo Creator 0445 - New plan,8650.0,2026-09-10 15:01:31,2026-10-14 00:00:00,newbusiness,Chose a competitor,migration_request,2026-11-01 00:00:00
+41000507,default,closedlost,7001,false,Demo Creator 0442 - New plan,28330.0,2026-09-10 15:38:49,2026-09-24 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000508,default,closedwon,7001,false,Demo Creator 0099 - Expansion,1400.0,2026-09-10 20:00:29,2026-10-26 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000509,default,closedlost,7001,false,Demo Creator 0438 - New plan,13600.0,2026-09-10 21:50:58,2026-10-23 00:00:00,newbusiness,Timing,inbound_demo_request,2026-11-01 00:00:00
+41000510,default,closedlost,7004,false,Demo Creator 0444 - New plan,1560.0,2026-09-11 14:13:20,2026-09-17 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000511,default,decisionmakerboughtin,7005,false,Demo Creator 0437 - New plan,6140.0,2026-09-11 17:58:02,2026-09-30 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000512,default,closedwon,7001,false,Demo Creator 0260 - Expansion,2110.0,2026-09-11 20:54:50,2026-10-05 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000513,default,closedlost,7005,false,Demo Creator 0446 - New plan,8530.0,2026-09-14 18:40:54,2026-10-02 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000514,default,contractsent,7002,false,Demo Creator 0447 - New plan,22340.0,2026-09-15 13:46:38,2026-10-29 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000515,default,closedwon,7001,false,Demo Creator 0029 - Expansion,970.0,2026-09-15 21:40:00,2026-10-08 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000516,default,closedlost,7001,false,Demo Creator 0448 - New plan,2360.0,2026-09-16 16:19:57,2026-10-19 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000517,default,decisionmakerboughtin,7005,false,Demo Creator 0449 - New plan,7090.0,2026-09-17 18:41:15,2026-09-30 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000518,default,closedwon,7005,false,Demo Creator 0128 - Expansion,11900.0,2026-09-17 21:52:02,2026-10-08 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000519,default,closedwon,7004,false,Demo Creator 0010 - Expansion,2120.0,2026-09-18 21:44:39,2026-10-05 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000520,default,closedlost,7002,false,Demo Creator 0254 - Expansion,9870.0,2026-09-21 16:30:13,2026-10-12 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000521,default,closedlost,7004,false,Demo Creator 0462 - New plan,6080.0,2026-09-21 17:06:52,2026-09-28 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000522,default,closedwon,7004,false,Demo Creator 0454 - New plan,7940.0,2026-09-21 20:44:51,2026-10-22 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000523,default,closedlost,7002,false,Demo Creator 0461 - New plan,7250.0,2026-09-21 21:29:04,2026-10-13 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000524,default,decisionmakerboughtin,7006,false,Demo Creator 0451 - New plan,30750.0,2026-09-22 14:56:18,2026-09-30 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000525,default,closedlost,7002,false,Demo Creator 0457 - New plan,5660.0,2026-09-22 17:00:34,2026-09-30 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000526,default,closedwon,7004,false,Demo Creator 0113 - Expansion,780.0,2026-09-22 18:03:36,2026-10-23 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000527,default,contractsent,7006,false,Demo Creator 0450 - New plan,1630.0,2026-09-22 18:05:24,2026-09-30 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000528,default,contractsent,7002,false,Demo Creator 0458 - New plan,13480.0,2026-09-22 19:50:03,2026-11-13 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000529,default,decisionmakerboughtin,7005,false,Demo Creator 0456 - New plan,7480.0,2026-09-22 20:07:34,2026-11-29 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000530,default,closedlost,7005,false,Demo Creator 0453 - New plan,11320.0,2026-09-23 13:44:04,2026-10-15 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000531,default,closedlost,7002,false,Demo Creator 0460 - New plan,2810.0,2026-09-23 16:19:14,2026-10-14 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000532,default,closedlost,7002,true,Demo Creator 0463 - New plan,2240.0,2026-09-24 13:22:22,2026-10-05 00:00:00,newbusiness,Price,inbound_demo_request,2026-11-01 00:00:00
+41000533,default,closedlost,7005,false,Demo Creator 0459 - New plan,5820.0,2026-09-24 14:06:01,2026-10-05 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000534,default,closedwon,7001,false,Demo Creator 0455 - New plan,5130.0,2026-09-24 14:33:23,2026-10-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000535,default,closedlost,7001,false,Demo Creator 0022 - Expansion,620.0,2026-09-24 20:04:45,2026-10-12 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000536,default,closedwon,7002,false,Demo Creator 0304 - Expansion,550.0,2026-09-25 15:34:27,2026-10-12 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000537,default,closedlost,7002,false,Demo Creator 0452 - New plan,15880.0,2026-09-25 17:55:38,2026-10-15 00:00:00,newbusiness,Price,migration_request,2026-11-01 00:00:00
+41000538,default,closedlost,7001,false,Demo Creator 0470 - New plan,3710.0,2026-09-28 14:15:04,2026-10-20 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000539,default,closedwon,7004,false,Demo Creator 0473 - New plan,3340.0,2026-09-28 19:43:51,2026-09-28 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000540,default,closedwon,7002,false,Demo Creator 0472 - New plan,20280.0,2026-09-28 20:08:25,2026-10-26 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000541,default,contractsent,7006,false,Demo Creator 0467 - New plan,6740.0,2026-09-29 13:37:26,2026-09-30 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000542,default,closedlost,7002,false,Demo Creator 0465 - New plan,7380.0,2026-09-29 13:45:36,2026-10-27 00:00:00,newbusiness,Missing feature,migration_request,2026-11-01 00:00:00
+41000543,default,contractsent,7002,false,Demo Creator 0474 - New plan,30570.0,2026-09-29 14:58:34,2026-09-30 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000544,default,closedlost,7004,false,Demo Creator 0468 - New plan,32580.0,2026-09-29 17:23:33,2026-10-09 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000545,default,closedlost,7001,false,Demo Creator 0469 - New plan,7640.0,2026-09-29 21:20:56,2026-10-05 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000546,default,closedwon,7002,false,Demo Creator 0202 - Expansion,4570.0,2026-09-30 13:19:21,2026-10-21 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000547,default,contractsent,7002,false,Demo Creator 0464 - New plan,5490.0,2026-09-30 14:33:51,2026-11-19 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000548,default,closedlost,7001,false,Demo Creator 0471 - New plan,1530.0,2026-09-30 19:19:46,2026-10-06 00:00:00,newbusiness,Chose a competitor,product_usage,2026-11-01 00:00:00
+41000549,default,presentationscheduled,7005,false,Demo Creator 0466 - New plan,1890.0,2026-09-30 19:46:52,2026-11-24 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000550,default,closedlost,7001,false,Demo Creator 0484 - New plan,27290.0,2026-10-05 14:55:02,2026-10-19 00:00:00,newbusiness,Missing feature,inbound_demo_request,2026-11-01 00:00:00
+41000551,default,presentationscheduled,7005,false,Demo Creator 0479 - New plan,7460.0,2026-10-05 15:53:19,2026-10-31 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000552,default,closedlost,7002,false,Demo Creator 0476 - New plan,3920.0,2026-10-05 21:37:29,2026-10-12 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000553,default,closedlost,7001,false,Demo Creator 0480 - New plan,14820.0,2026-10-06 14:28:10,2026-10-19 00:00:00,newbusiness,Chose a competitor,outbound,2026-11-01 00:00:00
+41000554,default,closedlost,7001,false,Demo Creator 0482 - New plan,9670.0,2026-10-08 13:39:52,2026-10-26 00:00:00,newbusiness,No decision,outbound,2026-11-01 00:00:00
+41000555,default,closedlost,7002,false,Demo Creator 0475 - New plan,2020.0,2026-10-08 14:40:22,2026-10-19 00:00:00,newbusiness,Missing feature,product_usage,2026-11-01 00:00:00
+41000556,default,closedlost,7002,false,Demo Creator 0483 - New plan,2930.0,2026-10-08 21:02:19,2026-10-26 00:00:00,newbusiness,Price,outbound,2026-11-01 00:00:00
+41000557,default,decisionmakerboughtin,7005,false,Demo Creator 0481 - New plan,23820.0,2026-10-09 13:59:10,2026-11-10 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000558,default,closedlost,7001,false,Demo Creator 0477 - New plan,1980.0,2026-10-09 15:05:30,2026-10-16 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000559,default,presentationscheduled,7004,false,Demo Creator 0478 - New plan,16380.0,2026-10-09 15:18:38,2026-12-14 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000560,default,closedwon,7001,false,Demo Creator 0235 - Expansion,830.0,2026-10-09 20:18:25,2026-10-20 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000561,default,closedlost,7004,false,Demo Creator 0487 - New plan,12570.0,2026-10-12 14:08:57,2026-10-26 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000562,default,qualifiedtobuy,7004,false,Demo Creator 0499 - New plan,4030.0,2026-10-12 15:35:57,2026-11-25 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000563,default,qualifiedtobuy,7002,false,Demo Creator 0485 - New plan,9800.0,2026-10-12 16:22:41,2026-12-14 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000564,default,presentationscheduled,7004,false,Demo Creator 0490 - New plan,2980.0,2026-10-13 15:27:52,2026-11-23 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000565,default,qualifiedtobuy,7001,false,Demo Creator 0488 - New plan,2480.0,2026-10-13 15:30:55,2026-11-25 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000566,default,decisionmakerboughtin,7001,false,Demo Creator 0486 - New plan,1830.0,2026-10-13 17:54:13,2026-11-21 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000567,default,presentationscheduled,7004,false,Demo Creator 0496 - New plan,7140.0,2026-10-13 18:29:58,2026-10-31 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000568,default,closedlost,7004,false,Demo Creator 0491 - New plan,20230.0,2026-10-13 20:23:44,2026-10-21 00:00:00,newbusiness,Price,product_usage,2026-11-01 00:00:00
+41000569,default,presentationscheduled,7001,false,Demo Creator 0489 - New plan,5480.0,2026-10-14 19:01:00,2026-11-18 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000570,default,presentationscheduled,7005,false,Demo Creator 0501 - New plan,1770.0,2026-10-15 14:18:50,2026-10-31 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000571,default,closedlost,7004,false,Demo Creator 0492 - New plan,,2026-10-15 14:38:38,2026-10-20 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000572,default,closedlost,7001,false,Demo Creator 0497 - New plan,7300.0,2026-10-15 16:17:52,2026-10-22 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000573,default,qualifiedtobuy,7004,false,Demo Creator 0498 - New plan,2280.0,2026-10-15 19:10:45,2026-10-31 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000574,default,closedlost,7004,false,Demo Creator 0493 - New plan,22680.0,2026-10-15 21:27:59,2026-10-20 00:00:00,newbusiness,No decision,inbound_demo_request,2026-11-01 00:00:00
+41000575,default,presentationscheduled,7004,false,Demo Creator 0495 - New plan,2340.0,2026-10-16 17:02:40,2026-10-31 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000576,default,presentationscheduled,7002,false,Demo Creator 0494 - New plan,5520.0,2026-10-16 18:08:06,2026-11-16 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000577,default,qualifiedtobuy,7004,false,Demo Creator 0002 - Expansion,700.0,2026-10-16 18:43:13,2026-10-31 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000578,default,closedlost,7004,false,Demo Creator 0500 - New plan,1940.0,2026-10-16 19:18:47,2026-10-26 00:00:00,newbusiness,Chose a competitor,inbound_demo_request,2026-11-01 00:00:00
+41000579,default,presentationscheduled,7001,false,Demo Creator 0506 - New plan,4060.0,2026-10-20 14:04:21,2026-12-01 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000580,default,decisionmakerboughtin,7004,false,Demo Creator 0502 - New plan,15420.0,2026-10-20 19:14:20,2026-11-27 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000581,default,presentationscheduled,7005,false,Demo Creator 0509 - New plan,13870.0,2026-10-20 19:24:30,2026-11-21 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000582,default,presentationscheduled,7004,false,Demo Creator 0107 - Expansion,4510.0,2026-10-20 21:33:33,2026-12-09 00:00:00,existingbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000583,default,qualifiedtobuy,7004,false,Demo Creator 0503 - New plan,6180.0,2026-10-21 17:50:21,2026-12-19 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000584,default,qualifiedtobuy,7002,false,Demo Creator 0505 - New plan,5180.0,2026-10-22 13:34:12,2026-12-10 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000585,default,qualifiedtobuy,7004,true,Demo Creator 0507 - New plan,6220.0,2026-10-22 17:59:34,2026-10-31 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000586,default,presentationscheduled,7004,false,Demo Creator 0067 - Expansion,10990.0,2026-10-22 20:26:26,2026-12-22 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000587,default,presentationscheduled,7001,false,Demo Creator 0504 - New plan,11270.0,2026-10-22 20:46:38,2026-10-31 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000588,default,qualifiedtobuy,7005,false,Demo Creator 0508 - New plan,2170.0,2026-10-22 20:48:17,2026-12-22 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000589,default,presentationscheduled,7001,false,Demo Creator 0397 - Expansion,6850.0,2026-10-23 14:22:38,2026-11-28 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000590,default,qualifiedtobuy,7004,false,Demo Creator 0515 - New plan,20230.0,2026-10-26 14:48:20,2026-10-31 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000591,default,appointmentscheduled,7004,false,Demo Creator 0510 - New plan,7260.0,2026-10-27 18:19:24,2026-10-31 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000592,default,appointmentscheduled,7001,false,Demo Creator 0513 - New plan,5220.0,2026-10-27 20:20:33,2026-12-03 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000593,default,appointmentscheduled,7005,false,Demo Creator 0518 - New plan,,2026-10-27 21:09:14,2026-11-28 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000594,default,appointmentscheduled,7002,false,Demo Creator 0520 - New plan,,2026-10-28 14:03:44,2026-12-09 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000595,default,appointmentscheduled,7005,false,Demo Creator 0324 - Expansion,5820.0,2026-10-28 15:59:37,2026-12-22 00:00:00,existingbusiness,,product_usage,2026-11-01 00:00:00
+41000596,default,appointmentscheduled,7004,false,Demo Creator 0523 - New plan,29800.0,2026-10-28 16:58:14,2026-11-30 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000597,default,appointmentscheduled,7001,false,Demo Creator 0514 - New plan,14970.0,2026-10-28 17:28:07,2026-12-06 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00
+41000598,default,appointmentscheduled,7005,false,Demo Creator 0517 - New plan,,2026-10-28 18:55:33,2026-10-31 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000599,default,appointmentscheduled,7002,false,Demo Creator 0519 - New plan,27490.0,2026-10-28 20:14:25,2026-12-26 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000600,default,appointmentscheduled,7001,false,Demo Creator 0511 - New plan,4190.0,2026-10-28 20:37:46,2026-10-31 00:00:00,newbusiness,,inbound_demo_request,2026-11-01 00:00:00
+41000601,default,qualifiedtobuy,7002,false,Demo Creator 0512 - New plan,3010.0,2026-10-29 18:17:51,2026-10-31 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000602,default,appointmentscheduled,7001,false,Demo Creator 0521 - New plan,,2026-10-29 18:24:28,2026-12-14 00:00:00,newbusiness,,product_usage,2026-11-01 00:00:00
+41000603,default,appointmentscheduled,7005,false,Demo Creator 0516 - New plan,19790.0,2026-10-30 14:11:45,2026-10-31 00:00:00,newbusiness,,migration_request,2026-11-01 00:00:00
+41000604,default,appointmentscheduled,7002,false,Demo Creator 0209 - Expansion,4480.0,2026-10-30 14:26:19,2026-12-16 00:00:00,existingbusiness,,outbound,2026-11-01 00:00:00
+41000605,default,appointmentscheduled,7001,false,Demo Creator 0522 - New plan,2200.0,2026-10-30 21:36:36,2026-12-29 00:00:00,newbusiness,,outbound,2026-11-01 00:00:00

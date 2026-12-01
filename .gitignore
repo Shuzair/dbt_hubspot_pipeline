@@ -1,0 +1,13 @@
+# Local database
+*.duckdb
+*.duckdb.wal
+
+# dbt and Python build output
+target/
+dbt_packages/
+logs/
+.venv/
+__pycache__/
+
+# dbt writes this beside profiles.yml: a random id for its usage statistics
+.user.yml

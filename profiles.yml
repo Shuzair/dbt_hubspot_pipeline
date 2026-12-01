@@ -1,0 +1,11 @@
+# One local DuckDB file, ignored by git. There are no secrets in this file.
+# TimeZone is set to UTC so every time in the models is a UTC time, whatever computer runs it.
+hubspot_pipeline:
+  target: demo
+  outputs:
+    demo:
+      type: duckdb
+      path: pipeline_demo.duckdb
+      threads: 1
+      settings:
+        TimeZone: UTC

@@ -1,0 +1,142 @@
+version: 2
+
+# Staging: one model per raw table. Each only renames columns and sets types, so that
+# everything after it reads the same names whatever loaded the data.
+models:
+  - name: stg_hubspot__deals
+    description: One row per deal as it is now, including deleted and test deals. They are marked here and taken out one step later.
+    columns:
+      - name: deal_id
+        description: HubSpot's id of the deal.
+        data_tests:
+          - unique
+          - not_null
+      - name: stage_id
+        description: The stage the deal is in now.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_hubspot__pipeline_stages')
+                field: stage_id
+      - name: owner_id
+        description: The person who owns the deal now.
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_hubspot__owners')
+                field: owner_id
+      - name: amount
+        description: The total value of the deal. In the demo it is the first year's subscription. Empty when nobody has filled it in.
+      - name: created_at
+        description: HubSpot's create date, in UTC.
+        data_tests:
+          - not_null
+      - name: close_date
+        description: >
+          HubSpot's close date. For an open deal it is the day the deal is expected to close; for a closed deal it is
+          the day it closed. HubSpot sets it to the current day when a deal is moved into a closed stage, and a person
+          can change it afterwards.
+      - name: deal_type
+        description: HubSpot's deal type. newbusiness is a new customer, existingbusiness is more business with a customer.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['newbusiness', 'existingbusiness']
+      - name: deal_source
+        description: A custom property of this demo, saying how the deal started. 'unknown' when it was left empty.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['inbound_demo_request', 'product_usage', 'outbound', 'migration_request', 'unknown']
+      - name: is_deleted
+        description: True when the deal was deleted in HubSpot. The loader keeps the row.
+      - name: is_test
+        description: True when the deal's name starts with "test". These are deals somebody made to try something out.
+      - name: synced_at
+        description: When the loader last wrote the row, in UTC.
+
+  - name: stg_hubspot__deal_stages
+    description: One row each time HubSpot recorded a stage on a deal. The same stage can be written twice in a row.
+    columns:
+      - name: deal_id
+        data_tests:
+          - not_null
+      - name: stage_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_hubspot__pipeline_stages')
+                field: stage_id
+      - name: entered_at
+        description: When the stage was written, in UTC.
+        data_tests:
+          - not_null
+      - name: change_source
+        description: What made the change, as HubSpot names it (a person in the app, an import, an automation).
+
+  - name: stg_hubspot__deal_property_history
+    description: One row each time HubSpot recorded a new amount or a new owner on a deal.
+    columns:
+      - name: deal_id
+        data_tests:
+          - not_null
+      - name: property_name
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['amount', 'hubspot_owner_id']
+      - name: property_value
+        description: The value written, as text.
+      - name: changed_at
+        data_tests:
+          - not_null
+
+  - name: stg_hubspot__pipeline_stages
+    description: One row per stage of a pipeline.
+    columns:
+      - name: stage_id
+        data_tests:
+          - unique
+          - not_null
+      - name: stage_order
+        description: The place of the stage in the pipeline, starting at 0.
+      - name: probability
+        description: The win probability set for the stage in HubSpot, from 0 to 1.
+      - name: is_closed
+        description: True for a stage that ends a deal.
+      - name: is_closed_won
+        description: True for a closed stage with a probability of 1.
+      - name: is_closed_lost
+        description: True for a closed stage with a probability below 1.
+
+  - name: stg_hubspot__owners
+    description: One row per owner. People who have left stay in the table with is_active false.
+    columns:
+      - name: owner_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_hubspot__companies
+    description: One row per company.
+    columns:
+      - name: company_id
+        data_tests:
+          - unique
+          - not_null
+      - name: subscriber_count
+        description: A custom property of this demo. How many subscribers the creator has. Empty for agencies.
+
+  - name: stg_hubspot__deal_companies
+    description: One row per link between a deal and a company. A deal can be linked to several.
+    columns:
+      - name: deal_id
+        data_tests:
+          - not_null
+      - name: company_id
+        data_tests:
+          - not_null
+      - name: is_primary
+        description: True for the deal's main company.

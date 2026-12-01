@@ -1,0 +1,7 @@
+owner_id,first_name,last_name,is_active,created_at
+7001,Demo,Rep 1,true,2025-06-02 00:00:00
+7002,Demo,Rep 2,true,2025-06-02 00:00:00
+7003,Demo,Rep 3,false,2025-09-01 00:00:00
+7004,Demo,Rep 4,true,2025-09-01 00:00:00
+7005,Demo,Rep 5,true,2026-06-15 00:00:00
+7006,Demo,Sales Manager,true,2025-06-02 00:00:00

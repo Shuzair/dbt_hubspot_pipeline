@@ -1,0 +1,452 @@
+version: 2
+
+# The tables other people read. Deleted deals and test deals are not in any of them.
+# The README says, for each number, which definition was chosen and what else it could have been.
+models:
+  - name: fct_deals
+    description: >
+      One row per deal, as it is now, with what its history says about how it got there. Use it for anything
+      counted per deal: deals won, win rate, deal size, days to close. Deals won, amount won and deal size
+      count every won deal. Win rate counts only the deals where counts_in_win_rate is true, and
+      days_to_close is empty for every other deal: both leave out a deal that was typed in after it had
+      closed (closed_through_pipeline is false for it). "Now" is the last day of data, which is the last
+      date_day in fct_pipeline_daily. It is not the day on which somebody asks.
+    columns:
+      - name: deal_id
+        description: HubSpot's id of the deal.
+        data_tests:
+          - unique
+          - not_null
+      - name: deal_name
+        description: The deal's name in HubSpot.
+      - name: pipeline_id
+        description: The HubSpot pipeline the deal is in. The demo has one, HubSpot's default sales pipeline.
+      - name: stage_id
+        description: The stage the deal is in now.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_pipeline_stages')
+                field: stage_id
+      - name: stage_label
+        description: The name of that stage.
+      - name: stage_order
+        description: The place of that stage in the pipeline, starting at 0.
+      - name: deal_type
+        description: newbusiness for a new customer, existingbusiness for more business with a customer.
+      - name: deal_source
+        description: How the deal started. A custom property of this demo.
+      - name: company_id
+        description: The deal's primary company.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_companies')
+                field: company_id
+      - name: owner_id
+        description: The person who owns the deal now.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_owners')
+                field: owner_id
+      - name: first_owner_id
+        description: The person who owned the deal first.
+      - name: owner_changes
+        description: How many times the deal went to another owner.
+      - name: created_at
+        description: HubSpot's create date, in UTC.
+      - name: created_date
+        description: The UTC day of created_at.
+      - name: is_closed
+        description: True when the deal is in a closed stage now.
+      - name: is_open
+        description: True when the deal is in an open stage now.
+      - name: is_won
+        description: True when the deal is in the closed won stage now.
+      - name: is_lost
+        description: True when the deal is in the closed lost stage now.
+      - name: close_date
+        description: >
+          For a closed deal, HubSpot's close date. This is the date that puts a deal into a month, because it
+          is the date people see on the deal in HubSpot. Empty for an open deal.
+      - name: expected_close_date
+        description: For an open deal, HubSpot's close date, which is then only an expectation. Empty for a closed deal.
+      - name: closed_at
+        description: When HubSpot recorded the move into the closed stage the deal is in, in UTC. Empty for an open deal.
+      - name: amount
+        description: The total value of the deal now. In the demo, the first year's subscription.
+      - name: monthly_amount
+        description: amount divided by 12. In the demo every deal is a one-year subscription, so this is the monthly recurring revenue it adds.
+      - name: is_missing_amount
+        description: True when the deal has no amount.
+      - name: first_amount
+        description: The first amount written on the deal.
+      - name: amount_changes
+        description: How many times the amount was changed after it was first written.
+      - name: stage_probability
+        description: The win probability of the deal's stage, from 0 to 1.
+      - name: weighted_amount
+        description: For an open deal, amount times stage_probability. HubSpot calls this the weighted amount. Empty for a closed deal.
+      - name: stage_stays
+        description: How many stays in a stage the deal has had. A deal that returned to a stage has more than one stay there.
+      - name: furthest_open_stage_order
+        description: >
+          The furthest open stage the deal was ever in. Empty for a deal that was never in an open stage.
+          This is where the deal was, not how far the funnel counts it: a won deal counts for every stage,
+          also for one it jumped over. sales_funnel_by_deal has one row for every stage a deal got as far as.
+      - name: stages_skipped
+        description: >
+          How many open stages the deal jumped over, added up over its moves from one open stage to a later
+          open stage. A move into a closed stage is never counted as a jump. A deal won straight from
+          Decision maker bought-in was never in Contract sent: that is not counted here, though the funnel
+          counts the deal at Contract sent.
+      - name: backward_moves
+        description: How many times the deal went from an open stage to an earlier one.
+      - name: times_reopened
+        description: How many times the deal went from a closed stage back to an open one.
+      - name: was_logged_closed
+        description: True when the first stage ever recorded for the deal was a closed one, so it was typed in after the fact.
+      - name: closed_lost_reason
+        description: HubSpot's closed lost reason. Often left empty.
+      - name: closed_through_pipeline
+        description: >
+          True for a closed deal that went through the pipeline, false for one typed in after it had closed.
+          Only these deals count towards win rate, days to close and the funnel.
+      - name: counts_in_win_rate
+        description: >
+          True for a deal that counts in the win rate: a closed deal that went through the pipeline. False for
+          an open deal, which has no result yet, and for a deal typed in after it had closed, which is always
+          a win. The win rate is the won deals among the rows where this is true, divided by all the rows where
+          it is true. These are the same deals as closed_through_pipeline. The column is here so that the
+          table itself says which deals the win rate counts.
+      - name: days_to_close
+        description: >
+          For a deal that closed through the pipeline, won or lost, the days from created_date to close_date.
+          This is how HubSpot describes its own "Days to close". Empty for an open deal, and for a deal typed
+          in after it closed: that deal's create date is the day it was typed in, so the difference would be
+          zero or negative and would not be a length of time. An average or a median over this column
+          therefore counts only the deals that went through the pipeline, with no filter needed for that.
+          It counts the lost ones as well as the won ones. The days-to-close numbers in
+          sales_metrics_monthly are for won deals: add is_won to get the same numbers from this column.
+      - name: days_closed_before_recorded
+        description: How many days close_date lies before the day HubSpot recorded the close. 0 when nobody changed the close date.
+      - name: is_close_date_set_back
+        description: >
+          True for a deal that went through the pipeline and whose close date is more than 7 days before the day
+          the close was recorded. Somebody moved the date by hand, and the deal can land in an earlier month than
+          the one it was closed in.
+      - name: is_overdue
+        description: True for an open deal whose expected close date is on or before the last day of data.
+
+  - name: fct_deal_stage_history
+    description: >
+      One row per deal per stay in a stage. Use it for time spent in a stage and for how deals move: forward,
+      over a stage, back, or open again after closing. A deal that comes back to a stage starts a new stay
+      there. For how long deals stay in a stage, use the stays that have ended (exited_at is filled),
+      whichever stage came next. A stay that is still running has no final length yet. A stage that a
+      deal jumped over has no row here. For which deals got as far as a stage, use sales_funnel_by_deal.
+    data_tests:
+      - unique_together:
+          arguments:
+            columns: ['deal_id', 'stay_number']
+    columns:
+      - name: deal_id
+        description: HubSpot's id of the deal.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_deals')
+                field: deal_id
+      - name: stay_number
+        description: 1 for the deal's first stay, 2 for the next, and so on.
+      - name: stage_id
+        description: The stage of this stay.
+      - name: stage_label
+        description: The name of that stage.
+      - name: stage_order
+        description: The place of that stage in the pipeline, starting at 0.
+      - name: is_closed
+        description: True when the stage of this stay is closed won or closed lost.
+      - name: entered_at
+        description: When the deal entered the stage, in UTC.
+      - name: exited_at
+        description: When the deal left the stage, in UTC. Empty for the stay the deal is in now.
+      - name: is_current
+        description: True for the stay the deal is in now.
+      - name: days_in_stage
+        description: Days from entered_at to exited_at. For the current stay, days up to the moment the data was loaded.
+      - name: previous_stage_id
+        description: The stage the deal came from. Empty for the first stay.
+      - name: is_reopening
+        description: True when the deal came from a closed stage into an open one.
+      - name: is_backward_move
+        description: True when the deal came from a later open stage.
+      - name: stages_skipped
+        description: >
+          How many open stages lie between the stage the deal came from and this one. Counted only when both
+          are open stages and this one is the later: 0 for the first stay, for a move back, for a reopening
+          and for a move into a closed stage.
+
+  - name: fct_deal_owner_history
+    description: One row per deal per period with one owner. Use it to see who owned a deal at a given time.
+    data_tests:
+      - unique_together:
+          arguments:
+            columns: ['deal_id', 'valid_from']
+    columns:
+      - name: deal_id
+        description: HubSpot's id of the deal.
+        data_tests:
+          - not_null
+      - name: owner_id
+        description: The owner in this period. Empty for a period in which the deal had no owner.
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_owners')
+                field: owner_id
+      - name: previous_owner_id
+        description: The owner before this one. Empty for the first owner.
+      - name: valid_from
+        description: When this owner got the deal, in UTC.
+      - name: valid_to
+        description: When the next owner got it, in UTC. Empty for the current owner.
+      - name: is_current
+        description: True for the period with the owner the deal has now.
+      - name: is_first_owner
+        description: True for the deal's first period, which starts at the deal's create date.
+
+  - name: fct_pipeline_daily
+    description: >
+      One row per day per deal that was open at the end of that day, with the stage, owner and amount it had
+      then. Use it for the size of the pipeline over time. Summing across days counts a deal once per day, so
+      always filter to one day or group by day.
+    data_tests:
+      - unique_together:
+          arguments:
+            columns: ['date_day', 'deal_id']
+    columns:
+      - name: date_day
+        description: The day. The row describes the deal at the end of it, in UTC.
+        data_tests:
+          - not_null
+      - name: deal_id
+        description: HubSpot's id of the deal.
+        data_tests:
+          - not_null
+      - name: stage_id
+        description: The stage the deal was in at the end of the day.
+      - name: stage_label
+        description: The name of that stage.
+      - name: stage_order
+        description: The place of that stage in the pipeline, starting at 0.
+      - name: stage_probability
+        description: The win probability of that stage, from 0 to 1.
+      - name: owner_id
+        description: The owner the deal had at the end of the day.
+      - name: amount
+        description: The amount the deal had at the end of the day. Empty when none had been filled in yet.
+      - name: weighted_amount
+        description: amount times the win probability of the stage.
+
+  - name: sales_metrics_monthly
+    description: >
+      One row per month with the numbers a sales team reviews. Deals created are placed by create date; deals
+      won and lost by close date; the open pipeline is read at the end of the month's last day.
+    columns:
+      - name: month_start
+        description: The first day of the month.
+        data_tests:
+          - unique
+          - not_null
+      - name: deals_created
+        description: Deals created in the month.
+      - name: amount_created
+        description: The amount those deals have now.
+      - name: deals_won
+        description: Deals that are won now and have their close date in the month.
+      - name: deals_lost
+        description: Deals that are lost now and have their close date in the month.
+      - name: amount_won
+        description: The amount of the deals won.
+      - name: new_business_amount_won
+        description: The part of amount_won from new customers.
+      - name: expansion_amount_won
+        description: The part of amount_won from existing customers.
+      - name: monthly_amount_won
+        description: The monthly recurring revenue the deals won add (amount divided by 12).
+      - name: average_won_amount
+        description: The average amount of the deals won. A won deal without an amount is left out, not counted as zero.
+      - name: deals_won_through_pipeline
+        description: Deals won that went through the pipeline. Deals typed in after they had closed are not in this number.
+      - name: deals_lost_through_pipeline
+        description: Deals lost that went through the pipeline.
+      - name: win_rate
+        description: >
+          deals_won_through_pipeline divided by deals_won_through_pipeline plus deals_lost_through_pipeline.
+          Open deals are not counted, and neither are deals typed in after they had closed. These are the
+          deals marked counts_in_win_rate in fct_deals.
+      - name: days_to_close_won_total
+        description: The days to close of the deals won through the pipeline, added up. Kept so that an average over several months can be worked out correctly.
+      - name: average_days_to_close_won
+        description: days_to_close_won_total divided by deals_won_through_pipeline.
+      - name: median_days_to_close_won
+        description: The middle value of days to close among the deals won through the pipeline. A few very slow deals move it less than they move the average.
+      - name: open_deals_at_month_end
+        description: Deals that were open at the end of the month's last day.
+      - name: open_amount_at_month_end
+        description: The amount those deals had then.
+      - name: weighted_amount_at_month_end
+        description: Each of those amounts times the win probability of the stage the deal was in then.
+
+  - name: sales_funnel
+    description: >
+      One row per deal source and open stage. Counts closed deals that went through the pipeline: how many
+      got as far as the stage, how many went further, and how many were lost there. A deal got as far as a
+      stage when it was in that stage or in a later one, so a deal that jumped over a stage still counts
+      for it, and a won deal counts for every stage. A deal is lost at the furthest open stage it was in.
+      sales_funnel_by_deal holds the same funnel with one row per deal and stage.
+    data_tests:
+      - unique_together:
+          arguments:
+            columns: ['deal_source', 'stage_id']
+    columns:
+      - name: deal_source
+        description: How the deal started.
+      - name: stage_id
+        description: The stage.
+      - name: stage_label
+        description: The name of that stage.
+      - name: stage_order
+        description: The place of that stage in the pipeline, starting at 0.
+      - name: deals_reached
+        description: Closed deals that were in this stage or a later one, or were won.
+      - name: deals_moved_on
+        description: Of those, the deals that were in a later stage, or were won.
+      - name: deals_lost_here
+        description: Lost deals for which this stage was the furthest they got.
+      - name: deals_won
+        description: Won deals of this source. The same on every row of a source.
+      - name: conversion_to_next_stage
+        description: deals_moved_on divided by deals_reached.
+      - name: win_rate_from_stage
+        description: deals_won divided by deals_reached. The chance that a deal which got this far was won.
+
+  - name: sales_funnel_by_deal
+    description: >
+      The funnel, deal by deal: one row per deal and open stage the deal got as far as. sales_funnel counts
+      the same deals in the same way. Only closed deals that went through the pipeline are here. A deal got
+      as far as a stage when it was in that stage or in a later one, or was won. So a deal that jumped over
+      a stage still has a row for it, with was_in_stage false, and a won deal has a row for every open
+      stage. The deals that got as far as a stage are the rows of that stage.
+    data_tests:
+      - unique_together:
+          arguments:
+            columns: ['deal_id', 'stage_id']
+    columns:
+      - name: deal_id
+        description: HubSpot's id of the deal.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_deals')
+                field: deal_id
+      - name: deal_source
+        description: How the deal started.
+      - name: stage_id
+        description: A stage the deal got as far as.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_pipeline_stages')
+                field: stage_id
+      - name: stage_label
+        description: The name of that stage.
+      - name: stage_order
+        description: The place of that stage in the pipeline, starting at 0.
+      - name: was_in_stage
+        description: >
+          True when the deal was in this stage at some time. False when it jumped over the stage and still
+          counts as having got that far.
+        data_tests:
+          - not_null
+      - name: moved_on
+        description: True when the deal went further than this stage. It was in a later stage, or it was won.
+        data_tests:
+          - not_null
+      - name: was_lost_here
+        description: True when the deal was lost and this stage was the furthest it got.
+        data_tests:
+          - not_null
+      - name: is_won
+        description: True when the deal was won. The same on every row of a deal.
+        data_tests:
+          - not_null
+
+  - name: dim_owners
+    description: One row per owner (sales rep), including people who have left.
+    columns:
+      - name: owner_id
+        description: HubSpot's id of the owner.
+        data_tests:
+          - unique
+          - not_null
+      - name: owner_name
+        description: The owner's name.
+      - name: is_active
+        description: False for someone who has left.
+      - name: created_at
+        description: When the owner was created in HubSpot, in UTC.
+
+  - name: dim_companies
+    description: One row per company.
+    columns:
+      - name: company_id
+        description: HubSpot's id of the company.
+        data_tests:
+          - unique
+          - not_null
+      - name: company_name
+        description: The company's name in HubSpot.
+      - name: subscriber_count
+        description: How many subscribers the company's list has. A custom property of this demo. Empty when not known.
+      - name: created_at
+        description: HubSpot's create date of the company, in UTC.
+      - name: subscriber_band
+        description: The company's list size in three bands, for comparing small and large creators.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['not known', 'under 50k', '50k to 200k', '200k and over']
+
+  - name: dim_pipeline_stages
+    description: One row per stage of the pipeline.
+    columns:
+      - name: stage_id
+        description: HubSpot's id of the stage, for example contractsent.
+        data_tests:
+          - unique
+          - not_null
+      - name: pipeline_id
+        description: The pipeline the stage belongs to.
+      - name: pipeline_label
+        description: The name of the pipeline.
+      - name: stage_label
+        description: The name of the stage as people see it in HubSpot, for example Contract sent.
+      - name: stage_order
+        description: The place of the stage in the pipeline, starting at 0. The two closed stages come last.
+      - name: probability
+        description: The win probability HubSpot gives the stage, from 0 to 1.
+      - name: is_closed
+        description: True for closed won and closed lost.
+      - name: is_closed_won
+        description: True for the closed won stage.
+      - name: is_closed_lost
+        description: True for the closed lost stage.

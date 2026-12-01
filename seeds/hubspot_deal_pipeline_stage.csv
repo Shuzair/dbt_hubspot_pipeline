@@ -1,0 +1,8 @@
+stage_id,pipeline_id,label,display_order,probability,is_closed
+appointmentscheduled,default,Appointment scheduled,0,0.2,false
+qualifiedtobuy,default,Qualified to buy,1,0.4,false
+presentationscheduled,default,Presentation scheduled,2,0.6,false
+decisionmakerboughtin,default,Decision maker bought-in,3,0.8,false
+contractsent,default,Contract sent,4,0.9,false
+closedwon,default,Closed won,5,1.0,true
+closedlost,default,Closed lost,6,0.0,true

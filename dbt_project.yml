@@ -1,0 +1,20 @@
+name: 'hubspot_pipeline'
+version: '0.1.0'
+config-version: 2
+
+profile: 'hubspot_pipeline'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  hubspot_pipeline:
+    staging:
+      +materialized: view     # staging only renames and fixes types, so a view is enough
+    intermediate:
+      +materialized: view     # shared steps that more than one mart needs
+    marts:
+      +materialized: table

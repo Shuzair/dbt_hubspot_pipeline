@@ -1,0 +1,79 @@
+version: 2
+
+# Demo data. Every row is made up by scripts/make_demo_data.py; no HubSpot account was read.
+# The tables are shaped like the ones a HubSpot loader leaves in a warehouse. Table and
+# column names follow Fivetran's HubSpot connector where its documentation gives them, cut
+# down to the columns the models use. On a real warehouse these would be dbt sources, and
+# only the staging models would change.
+seeds:
+  - name: hubspot_deal
+    description: Made-up deals as they are now, one row per deal. HubSpot properties carry the prefix property_. Demo data only.
+    config:
+      column_types:
+        deal_id: bigint
+        owner_id: bigint
+        is_deleted: boolean
+        property_amount: decimal(18,2)
+        property_createdate: timestamp
+        property_closedate: timestamp
+        property_closed_lost_reason: varchar
+        property_deal_source: varchar
+        _fivetran_synced: timestamp
+  - name: hubspot_deal_stage
+    description: Made-up stage history, one row each time a deal's stage was written. Demo data only.
+    config:
+      column_types:
+        deal_id: bigint
+        value: varchar
+        date_entered: timestamp
+        source: varchar
+  - name: hubspot_deal_property_history
+    description: Made-up history of the amount and the owner of each deal, one row per value written. Demo data only.
+    config:
+      column_types:
+        deal_id: bigint
+        name: varchar
+        value: varchar
+        timestamp: timestamp
+        source: varchar
+  - name: hubspot_deal_pipeline
+    description: The one pipeline of the demo.
+    config:
+      column_types:
+        pipeline_id: varchar
+  - name: hubspot_deal_pipeline_stage
+    description: The stages of the pipeline. Labels and probabilities are those of HubSpot's default sales pipeline.
+    config:
+      column_types:
+        stage_id: varchar
+        pipeline_id: varchar
+        probability: decimal(4,2)
+        is_closed: boolean
+  - name: hubspot_owner
+    description: Made-up sales reps. Demo data only.
+    config:
+      column_types:
+        owner_id: bigint
+        is_active: boolean
+        created_at: timestamp
+  - name: hubspot_company
+    description: Made-up companies (creators and a few agencies). Demo data only.
+    config:
+      column_types:
+        id: bigint
+        property_subscriber_count: bigint
+        property_createdate: timestamp
+        is_deleted: boolean
+  - name: hubspot_deal_company
+    description: Which companies a deal is linked to. A deal can have more than one. Demo data only.
+    config:
+      column_types:
+        deal_id: bigint
+        company_id: bigint
+        type_id: bigint
+  - name: hubspot_association_type
+    description: The kinds of link between a deal and a company. The one labelled Primary is the deal's main company.
+    config:
+      column_types:
+        id: bigint
+        label: varchar

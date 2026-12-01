@@ -1,0 +1,64 @@
+version: 2
+
+# Intermediate: the steps more than one mart needs. Nobody reads these directly.
+models:
+  - name: int_hubspot__valid_deals
+    description: The deals every number is built on. Deleted deals and test deals are taken out here, once.
+  - name: int_hubspot__deal_stage_periods
+    description: One row per deal per stay in a stage, with how the deal got there (forward, over a stage, back, or reopened).
+  - name: int_hubspot__deal_property_periods
+    description: One row per deal, property and period in which the property held one value. Covers the amount and the owner.
+  - name: int_hubspot__data_as_of
+    description: One row saying how far the data goes. Every "as of today" in the marts uses it, not the clock.
+  - name: int_hubspot__days
+    description: One row per day from the first deal to the last full day of data.
+
+# Unit tests: a few rows typed in by hand, and the rows the model must make of them.
+# They cover cases the demo data does not contain.
+unit_tests:
+  - name: stage_stays_from_a_messy_history
+    description: >
+      One deal whose stage is written twice, which then jumps over a stage, falls back, is lost and is
+      opened again. The repeated write must disappear, and each move must be named correctly.
+    model: int_hubspot__deal_stage_periods
+    given:
+      - input: ref('stg_hubspot__deal_stages')
+        rows:
+          - {deal_id: 1, stage_id: appointmentscheduled, entered_at: '2026-01-01 10:00:00'}
+          - {deal_id: 1, stage_id: appointmentscheduled, entered_at: '2026-01-01 10:01:00'}
+          - {deal_id: 1, stage_id: presentationscheduled, entered_at: '2026-01-05 10:00:00'}
+          - {deal_id: 1, stage_id: qualifiedtobuy, entered_at: '2026-01-08 10:00:00'}
+          - {deal_id: 1, stage_id: closedlost, entered_at: '2026-01-10 10:00:00'}
+          - {deal_id: 1, stage_id: qualifiedtobuy, entered_at: '2026-02-01 10:00:00'}
+      - input: ref('stg_hubspot__pipeline_stages')
+        rows:
+          - {stage_id: appointmentscheduled, stage_order: 0, is_closed: false}
+          - {stage_id: qualifiedtobuy, stage_order: 1, is_closed: false}
+          - {stage_id: presentationscheduled, stage_order: 2, is_closed: false}
+          - {stage_id: closedlost, stage_order: 6, is_closed: true}
+    expect:
+      rows:
+        - {deal_id: 1, stay_number: 1, stage_id: appointmentscheduled, exited_at: '2026-01-05 10:00:00', is_current: false, is_reopening: false, is_backward_move: false, stages_skipped: 0}
+        - {deal_id: 1, stay_number: 2, stage_id: presentationscheduled, exited_at: '2026-01-08 10:00:00', is_current: false, is_reopening: false, is_backward_move: false, stages_skipped: 1}
+        - {deal_id: 1, stay_number: 3, stage_id: qualifiedtobuy, exited_at: '2026-01-10 10:00:00', is_current: false, is_reopening: false, is_backward_move: true, stages_skipped: 0}
+        - {deal_id: 1, stay_number: 4, stage_id: closedlost, exited_at: '2026-02-01 10:00:00', is_current: false, is_reopening: false, is_backward_move: false, stages_skipped: 0}
+        - {deal_id: 1, stay_number: 5, stage_id: qualifiedtobuy, exited_at: null, is_current: true, is_reopening: true, is_backward_move: false, stages_skipped: 0}
+
+  - name: property_periods_keep_a_cleared_value
+    description: >
+      An amount is written, written again unchanged, cleared, and filled in again. The unchanged write
+      must disappear. The time without an amount must be its own period, and the amount filled in at the
+      end must not be taken for the first one.
+    model: int_hubspot__deal_property_periods
+    given:
+      - input: ref('stg_hubspot__deal_property_history')
+        rows:
+          - {deal_id: 1, property_name: amount, property_value: '100', changed_at: '2026-01-01 10:00:00'}
+          - {deal_id: 1, property_name: amount, property_value: '100', changed_at: '2026-01-02 10:00:00'}
+          - {deal_id: 1, property_name: amount, property_value: null, changed_at: '2026-01-03 10:00:00'}
+          - {deal_id: 1, property_name: amount, property_value: '80', changed_at: '2026-01-05 10:00:00'}
+    expect:
+      rows:
+        - {deal_id: 1, property_value: '100', previous_value: null, is_first_value: true, valid_from: '2026-01-01 10:00:00', valid_to: '2026-01-03 10:00:00'}
+        - {deal_id: 1, property_value: null, previous_value: '100', is_first_value: false, valid_from: '2026-01-03 10:00:00', valid_to: '2026-01-05 10:00:00'}
+        - {deal_id: 1, property_value: '80', previous_value: null, is_first_value: false, valid_from: '2026-01-05 10:00:00', valid_to: null}
